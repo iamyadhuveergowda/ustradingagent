@@ -5171,5 +5171,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261201-122606-BA",
+    "signal_time": "2026-12-01T12:26:06-05:00",
+    "judged_at": "2026-12-01T12:27:13-05:00",
+    "age_min": 1.1,
+    "ticker": "BA",
+    "action": "BUY",
+    "entry": 172.49,
+    "stop": 171.42,
+    "target": 175.17,
+    "qty": 228,
+    "setup_hash": "5c60380b8fe6a5b3e3b86d57f9deaffecc35c3cf",
+    "index_name": "SPY",
+    "index_day_pct": 0.758062092797721,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the entry at **172.49** is shallow and lacks a clear directional close; the last 5-minute candle (12:20) closed at the high (**172.49**), suggesting exhaustion rather than a fresh entry. The **vol_ratio (1.74)** is elevated but not decisive. Stop distance (**1.5 ATR**) is reasonable, but the **target (175.17, 3.75 ATR away)** may be too ambitious given the **214 minutes left** and the lack of a strong follow-through structure. The RSI (**55.75**) is neutral, not extreme, and does not justify a forced entry.",
+      "macro": "SPY's **+0.76%** day move aligns with the BUY thesis, but the lack of a clear intraday continuation pattern (e.g., higher highs, volume surge) weakens the case. The trade would require a breakout with conviction, which is absent here.",
+      "risk": "No earnings risk today/tomorrow. However, the **reward:risk (2.5)** is skewed by the aggressive target; a tighter stop (e.g., **172.00**) would improve the setup but would also reduce the reward. The **feasibility is empty**, but the geometry (target distance vs. time left) leans toward caution."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
