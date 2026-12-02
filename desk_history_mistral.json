@@ -5168,9 +5168,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.08,
+    "outcome_at": "2026-12-02T12:00:16-05:00"
   },
   {
     "signal_id": "20261201-122606-BA",
@@ -5196,9 +5196,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.01,
+    "outcome_at": "2026-12-02T12:00:16-05:00"
   },
   {
     "signal_id": "20261201-130716-DIS",
@@ -5224,8 +5224,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.37,
+    "outcome_at": "2026-12-02T12:00:16-05:00"
   }
 ]
