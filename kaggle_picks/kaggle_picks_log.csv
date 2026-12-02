@@ -13,15 +13,17 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-11-20,US,WMT,WMT,126.04,121.32,137.83,131.82,6,above 50d MA; 20d return +4.1%; RSI 60 strong; volume 1.2x avg; ATR 2.5% alive,3.14,59.8,0.0406,0.0249,CLOSE,2026-11-27,1.5021196785619648
 2026-11-23,US,COST,COST,1102.15,1070.84,1180.43,1123.67,7,above 50d MA; 20d return +9.9%; RSI 70 strong; volume 1.2x avg; near 20d high; ATR 1.9% alive,20.87,69.6,0.0985,0.0189,LOSS,2026-11-24,-1.0
 2026-11-23,US,WMT,WMT,127.95,123.23,139.75,131.82,6,above 50d MA; 20d return +6.7%; RSI 64 strong; volume 1.2x avg; ATR 2.5% alive,3.15,64.0,0.0672,0.0246,CLOSE,2026-11-30,0.440677707478151
-2026-11-24,US,COST,COST,1097.91,1067.07,1175.02,1123.67,6,above 50d MA; 20d return +9.2%; RSI 68 strong; volume 1.2x avg; ATR 1.9% alive,20.56,67.5,0.0923,0.0187,PENDING,,
-2026-11-24,US,WMT,WMT,129.58,124.75,141.66,131.82,6,above 50d MA; 20d return +7.7%; RSI 67 strong; near 20d high; ATR 2.5% alive,3.22,67.1,0.0772,0.0248,PENDING,,
+2026-11-24,US,COST,COST,1097.91,1067.07,1175.02,1123.67,6,above 50d MA; 20d return +9.2%; RSI 68 strong; volume 1.2x avg; ATR 1.9% alive,20.56,67.5,0.0923,0.0187,CLOSE,2026-12-01,-0.6760681389834625
+2026-11-24,US,WMT,WMT,129.58,124.75,141.66,131.82,6,above 50d MA; 20d return +7.7%; RSI 67 strong; near 20d high; ATR 2.5% alive,3.22,67.1,0.0772,0.0248,CLOSE,2026-12-01,-0.461698038484247
 2026-11-25,US,DIS,DIS,122.51,117.5,135.03,123.37,6,above 50d MA; 20d return +11.1%; RSI 64 strong; near 20d high; ATR 2.7% alive,3.34,64.5,0.1114,0.0273,PENDING,,
-2026-11-25,US,MCD,MCD,280.7,270.95,305.06,283.53,6,above 50d MA; 20d return +12.5%; RSI 67 strong; near 20d high; ATR 2.3% alive,6.5,67.5,0.1252,0.0231,PENDING,,
+2026-11-25,US,MCD,MCD,280.7,270.95,305.06,283.53,6,above 50d MA; 20d return +12.5%; RSI 67 strong; near 20d high; ATR 2.3% alive,6.5,67.5,0.1252,0.0231,LOSS,2026-12-01,-1.0
 2026-11-26,US,DIS,DIS,125.6,120.45,138.49,126.28,7,above 50d MA; 20d return +15.2%; RSI 69 strong; volume 1.2x avg; near 20d high; ATR 2.7% alive,3.44,68.9,0.1519,0.0274,PENDING,,
 2026-11-26,US,HD,HD,361.26,347.09,396.7,363.65,7,above 50d MA; 20d return +13.8%; RSI 68 strong; volume 1.2x avg; near 20d high; ATR 2.6% alive,9.45,68.5,0.1376,0.0262,PENDING,,
 2026-11-27,US,DIS,DIS,125.6,120.45,138.49,126.28,7,above 50d MA; 20d return +15.2%; RSI 69 strong; volume 1.2x avg; near 20d high; ATR 2.7% alive,3.44,68.9,0.1519,0.0274,PENDING,,
 2026-11-27,US,HD,HD,361.26,347.09,396.7,363.65,7,above 50d MA; 20d return +13.8%; RSI 68 strong; volume 1.2x avg; near 20d high; ATR 2.6% alive,9.45,68.5,0.1376,0.0262,PENDING,,
-2026-11-30,US,HD,HD,362.15,348.77,395.6,363.65,6,above 50d MA; 20d return +10.1%; RSI 69 strong; near 20d high; ATR 2.5% alive,8.92,68.9,0.1008,0.0246,PENDING,,
-2026-11-30,US,MCD,MCD,282.62,273.6,305.16,286.66,6,above 50d MA; 20d return +9.8%; RSI 68 strong; near 20d high; ATR 2.1% alive,6.01,68.1,0.0981,0.0213,PENDING,,
-2026-12-01,US,HON,HON,228.18,218.61,252.1,232.58,7,above 50d MA; 20d return +4.5%; RSI 58 strong; volume 1.2x avg; near 20d high; ATR 2.8% alive,6.38,58.2,0.0451,0.028,PENDING,,
+2026-11-30,US,HD,HD,362.15,348.77,395.6,363.65,6,above 50d MA; 20d return +10.1%; RSI 69 strong; near 20d high; ATR 2.5% alive,8.92,68.9,0.1008,0.0246,LOSS,2026-12-01,-1.0
+2026-11-30,US,MCD,MCD,282.62,273.6,305.16,286.66,6,above 50d MA; 20d return +9.8%; RSI 68 strong; near 20d high; ATR 2.1% alive,6.01,68.1,0.0981,0.0213,LOSS,2026-12-01,-1.0
 2026-12-01,US,AAPL,AAPL,354.0,342.62,382.45,360.83,7,above 50d MA; 20d return +2.7%; RSI 55 strong; volume 1.2x avg; near 20d high; ATR 2.1% alive,7.59,55.2,0.0272,0.0214,PENDING,,
+2026-12-01,US,HON,HON,228.18,218.61,252.1,232.58,7,above 50d MA; 20d return +4.5%; RSI 58 strong; volume 1.2x avg; near 20d high; ATR 2.8% alive,6.38,58.2,0.0451,0.028,PENDING,,
+2026-12-02,US,GE,GE,337.01,322.36,373.64,343.59,6,above 50d MA; 20d return +6.7%; RSI 59 strong; near 20d high; ATR 2.9% alive,9.77,59.5,0.0672,0.029,PENDING,,
+2026-12-02,US,PG,PG,172.02,167.86,182.42,174.56,6,above 50d MA; 20d return +5.2%; RSI 63 strong; near 20d high; ATR 1.6% alive,2.77,62.9,0.0517,0.0161,PENDING,,
