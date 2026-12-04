@@ -5227,5 +5227,33 @@
     "outcome": "CLOSE",
     "outcome_r": -0.37,
     "outcome_at": "2026-12-02T12:00:16-05:00"
+  },
+  {
+    "signal_id": "20261204-121123-TSLA",
+    "signal_time": "2026-12-04T12:11:23-05:00",
+    "judged_at": "2026-12-04T12:12:29-05:00",
+    "age_min": 1.1,
+    "ticker": "TSLA",
+    "action": "SELL",
+    "entry": 413.34,
+    "stop": 417.03,
+    "target": 404.11,
+    "qty": 95,
+    "setup_hash": "6fdc451e0ae121deb772cd675c2a323fb8367c2f",
+    "index_name": "SPY",
+    "index_day_pct": -1.0385234699538524,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price is extended into the SELL entry at 413.34, with the last 12 candles showing a clear upward momentum and a directional close above 415.00 in the 11:50 candle. The pullback from the highs at 11:55 (416.43) to the entry (413.34) is shallow (1.25 ATR) and lacks an orderly structure. The stop at 417.03 is above the recent highs, making it ineffective as a risk management tool. The target of 404.11 (3.75 ATR) is aggressive for the remaining 229 minutes, given the lack of exhaustion in the structure and the absence of a clear breakdown.",
+      "macro": "SPY day move (-1.04%) aligns with the SELL thesis, but TSLA’s relative strength and momentum into the entry weaken the trade’s validity. The lack of a clear breakdown or exhaustion pattern limits the trade’s feasibility.",
+      "risk": "No earnings risk today or tomorrow. However, the trade’s reward:risk (2.5) is skewed by the aggressive target, and the stop placement is ineffective given the recent highs. The vol_ratio (2.11) suggests directional buying pressure, not exhaustion."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
