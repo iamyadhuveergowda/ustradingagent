@@ -5252,8 +5252,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.61,
+    "outcome_at": "2026-12-04T22:03:42-05:00"
   }
 ]
