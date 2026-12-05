@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-04T21:19:14Z",
+  "fetched_at_utc": "2026-12-05T02:58:28Z",
   "source": "Yahoo Finance chart API (unofficial)",
   "indices": [
     {
@@ -9,8 +9,8 @@
       "prev_close": 7405.98,
       "change": -108.91,
       "change_pct": -1.471,
-      "quote_time_utc": "2026-12-04T21:19:12Z",
-      "quote_time_et": "16:19",
+      "quote_time_utc": "2026-12-04T21:45:25Z",
+      "quote_time_et": "16:45",
       "quote_date_et": "2026-12-04",
       "session_open": false,
       "spark": [
@@ -29,8 +29,8 @@
       "prev_close": 51156.87,
       "change": -396.08,
       "change_pct": -0.774,
-      "quote_time_utc": "2026-12-04T21:19:12Z",
-      "quote_time_et": "16:19",
+      "quote_time_utc": "2026-12-04T21:48:34Z",
+      "quote_time_et": "16:48",
       "quote_date_et": "2026-12-04",
       "session_open": false,
       "spark": [
@@ -49,8 +49,8 @@
       "prev_close": 24773.02,
       "change": -586.24,
       "change_pct": -2.366,
-      "quote_time_utc": "2026-12-04T21:19:13Z",
-      "quote_time_et": "16:19",
+      "quote_time_utc": "2026-12-04T22:15:59Z",
+      "quote_time_et": "17:15",
       "quote_date_et": "2026-12-04",
       "session_open": false,
       "spark": [
@@ -65,12 +65,12 @@
     {
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "price": 2772.9,
+      "price": 2772.91,
       "prev_close": 2778.7,
-      "change": -5.8,
+      "change": -5.79,
       "change_pct": -0.209,
-      "quote_time_utc": "2026-12-04T21:02:15Z",
-      "quote_time_et": "16:02",
+      "quote_time_utc": "2026-12-04T21:30:12Z",
+      "quote_time_et": "16:30",
       "quote_date_et": "2026-12-04",
       "session_open": false,
       "spark": [
@@ -85,12 +85,12 @@
     {
       "name": "CBOE VIX",
       "symbol": "^VIX",
-      "price": 21.77,
+      "price": 21.67,
       "prev_close": 18.46,
-      "change": 3.31,
-      "change_pct": 17.931,
-      "quote_time_utc": "2026-12-04T21:04:01Z",
-      "quote_time_et": "16:04",
+      "change": 3.21,
+      "change_pct": 17.389,
+      "quote_time_utc": "2026-12-04T21:15:01Z",
+      "quote_time_et": "16:15",
       "quote_date_et": "2026-12-04",
       "session_open": false,
       "spark": [
@@ -98,7 +98,7 @@
         19.26,
         18.38,
         18.46,
-        21.77
+        21.67
       ],
       "stale": false
     }
