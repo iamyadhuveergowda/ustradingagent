@@ -31,3 +31,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-03,US,PG,PG,174.32,170.2,184.62,174.56,6,above 50d MA; 20d return +7.6%; RSI 67 strong; near 20d high; ATR 1.6% alive,2.75,66.9,0.0757,0.0158,PENDING,,
 2026-12-04,US,GE,GE,339.54,325.85,373.77,343.59,7,above 50d MA; 20d return +3.1%; RSI 61 strong; volume 1.2x avg; near 20d high; ATR 2.7% alive,9.13,60.7,0.0306,0.0269,PENDING,,
 2026-12-04,US,PG,PG,175.15,171.04,185.42,175.37,6,above 50d MA; 20d return +4.7%; RSI 68 strong; near 20d high; ATR 1.6% alive,2.74,68.2,0.0468,0.0156,PENDING,,
+2026-12-07,US,GE,GE,336.82,323.0,371.36,343.59,6,above 50d MA; 20d return +7.0%; RSI 59 strong; near 20d high; ATR 2.7% alive,9.21,58.5,0.0702,0.0273,PENDING,,
+2026-12-07,US,PG,PG,175.88,171.82,186.03,178.24,6,above 50d MA; 20d return +5.3%; RSI 69 strong; near 20d high; ATR 1.5% alive,2.71,69.4,0.0525,0.0154,PENDING,,
