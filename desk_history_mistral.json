@@ -5283,5 +5283,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261207-114932-PEP",
+    "signal_time": "2026-12-07T11:49:32-05:00",
+    "judged_at": "2026-12-07T11:50:36-05:00",
+    "age_min": 1.1,
+    "ticker": "PEP",
+    "action": "SELL",
+    "entry": 137.79,
+    "stop": 138.43,
+    "target": 136.2,
+    "qty": 285,
+    "setup_hash": "5ac8b19c19b3fe8fcd2940eb59082262015b6edc",
+    "index_name": "SPY",
+    "index_day_pct": -1.0203801362337879,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the SELL entry at 137.79 lacks clear directional conviction. The last 12 candles show a choppy, sideways structure with no definitive exhaustion or break of structure. The 11:45 candle closed at 137.83, just above the entry, with minimal volume (405) and no clear momentum. The RSI (37.18) is neutral, not suggesting oversold conditions. The stop at 138.43 is 1.51 ATR away, which is tight given the lack of a strong breakdown signal. The target of 136.2 (3.74 ATR) is ambitious for the remaining 251 minutes, especially without a clear catalyst or structural breakdown.",
+      "macro": "SPY's -1.02% day move aligns with the SELL thesis, but intraday momentum is weak. No macro catalyst is evident in the payload to justify a trade.",
+      "risk": "No earnings or results risk identified. However, the lack of a clear breakdown or exhaustion pattern makes this a high-risk setup for a short trade. The reward:risk of 2.48 is theoretically attractive, but the structure does not support it."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
