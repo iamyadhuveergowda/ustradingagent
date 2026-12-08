@@ -23,8 +23,8 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-11-27,US,HD,HD,361.26,347.09,396.7,363.65,7,above 50d MA; 20d return +13.8%; RSI 68 strong; volume 1.2x avg; near 20d high; ATR 2.6% alive,9.45,68.5,0.1376,0.0262,CLOSE,2026-12-03,-0.45095306159579984
 2026-11-30,US,HD,HD,362.15,348.77,395.6,363.65,6,above 50d MA; 20d return +10.1%; RSI 69 strong; near 20d high; ATR 2.5% alive,8.92,68.9,0.1008,0.0246,LOSS,2026-12-01,-1.0
 2026-11-30,US,MCD,MCD,282.62,273.6,305.16,286.66,6,above 50d MA; 20d return +9.8%; RSI 68 strong; near 20d high; ATR 2.1% alive,6.01,68.1,0.0981,0.0213,LOSS,2026-12-01,-1.0
-2026-12-01,US,AAPL,AAPL,354.0,342.62,382.45,360.83,7,above 50d MA; 20d return +2.7%; RSI 55 strong; volume 1.2x avg; near 20d high; ATR 2.1% alive,7.59,55.2,0.0272,0.0214,PENDING,,
-2026-12-01,US,HON,HON,228.18,218.61,252.1,232.58,7,above 50d MA; 20d return +4.5%; RSI 58 strong; volume 1.2x avg; near 20d high; ATR 2.8% alive,6.38,58.2,0.0451,0.028,PENDING,,
+2026-12-01,US,AAPL,AAPL,354.0,342.62,382.45,360.83,7,above 50d MA; 20d return +2.7%; RSI 55 strong; volume 1.2x avg; near 20d high; ATR 2.1% alive,7.59,55.2,0.0272,0.0214,CLOSE,2026-12-07,-0.39894626932529675
+2026-12-01,US,HON,HON,228.18,218.61,252.1,232.58,7,above 50d MA; 20d return +4.5%; RSI 58 strong; volume 1.2x avg; near 20d high; ATR 2.8% alive,6.38,58.2,0.0451,0.028,CLOSE,2026-12-07,0.2163009404388709
 2026-12-02,US,GE,GE,337.01,322.36,373.64,343.59,6,above 50d MA; 20d return +6.7%; RSI 59 strong; near 20d high; ATR 2.9% alive,9.77,59.5,0.0672,0.029,PENDING,,
 2026-12-02,US,PG,PG,172.02,167.86,182.42,174.56,6,above 50d MA; 20d return +5.2%; RSI 63 strong; near 20d high; ATR 1.6% alive,2.77,62.9,0.0517,0.0161,PENDING,,
 2026-12-03,US,HON,HON,236.28,225.78,262.53,237.48,6,above 50d MA; 20d return +5.5%; RSI 65 strong; near 20d high; ATR 3.0% alive,7.0,65.1,0.0546,0.0296,PENDING,,
@@ -33,3 +33,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-04,US,PG,PG,175.15,171.04,185.42,175.37,6,above 50d MA; 20d return +4.7%; RSI 68 strong; near 20d high; ATR 1.6% alive,2.74,68.2,0.0468,0.0156,PENDING,,
 2026-12-07,US,GE,GE,336.82,323.0,371.36,343.59,6,above 50d MA; 20d return +7.0%; RSI 59 strong; near 20d high; ATR 2.7% alive,9.21,58.5,0.0702,0.0273,PENDING,,
 2026-12-07,US,PG,PG,175.88,171.82,186.03,178.24,6,above 50d MA; 20d return +5.3%; RSI 69 strong; near 20d high; ATR 1.5% alive,2.71,69.4,0.0525,0.0154,PENDING,,
+2026-12-08,US,MA,MA,674.55,653.56,727.04,682.16,6,above 50d MA; 20d return +3.3%; RSI 64 strong; near 20d high; ATR 2.1% alive,14.0,63.5,0.0335,0.0207,PENDING,,
+2026-12-08,US,MCD,MCD,284.07,275.31,305.96,288.72,6,above 50d MA; 20d return +2.7%; RSI 63 strong; near 20d high; ATR 2.1% alive,5.84,63.1,0.0273,0.0206,PENDING,,
