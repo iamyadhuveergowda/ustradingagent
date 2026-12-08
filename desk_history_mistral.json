@@ -5280,9 +5280,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.35,
+    "outcome_at": "2026-12-08T02:16:27-05:00"
   },
   {
     "signal_id": "20261207-114932-PEP",
@@ -5308,8 +5308,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.17,
+    "outcome_at": "2026-12-08T02:16:27-05:00"
   }
 ]
