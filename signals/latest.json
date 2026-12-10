@@ -1,30 +1,22 @@
 {
-  "signal_id": "20261210-131549-PEP",
-  "generated_at": "2026-12-10T13:15:49.034704-05:00",
-  "spy_day_pct": -2.50755578863112,
+  "signal_id": "20261210-131833-PEP",
+  "generated_at": "2026-12-10T13:18:33.849244-05:00",
+  "spy_day_pct": -2.431652889140366,
   "candidates": [
     {
       "ticker": "PEP",
       "signal": "SELL",
       "ltp": 132.97,
-      "stop": 133.56,
-      "target": 131.49,
+      "stop": 133.55,
+      "target": 131.54,
       "qty": 296,
       "indicators": {
         "rsi": 37.89,
-        "atr": 0.3938,
+        "atr": 0.3825,
         "vol_ratio": 3.17
       },
-      "scout_reason": "SPY -2.51% aligns with SELL",
+      "scout_reason": "SPY -2.43% aligns with SELL",
       "candles_5m": [
-        [
-          "11:35",
-          133.88,
-          133.88,
-          133.69,
-          133.69,
-          2952
-        ],
         [
           "11:40",
           133.79,
@@ -176,12 +168,20 @@
           132.91,
           132.97,
           7759
+        ],
+        [
+          "13:15",
+          133.0,
+          133.03,
+          132.96,
+          132.97,
+          2486
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-10T13:15:49.991213-05:00"
+      "outcome_at": "2026-12-10T13:18:34.680142-05:00"
     }
   ]
 }
