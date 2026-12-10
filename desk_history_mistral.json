@@ -5311,5 +5311,33 @@
     "outcome": "CLOSE",
     "outcome_r": -0.17,
     "outcome_at": "2026-12-08T02:16:27-05:00"
+  },
+  {
+    "signal_id": "20261210-114310-JNJ",
+    "signal_time": "2026-12-10T11:43:10-05:00",
+    "judged_at": "2026-12-10T11:43:29-05:00",
+    "age_min": 0.3,
+    "ticker": "JNJ",
+    "action": "SELL",
+    "entry": 261.03,
+    "stop": 262.58,
+    "target": 257.16,
+    "qty": 150,
+    "setup_hash": "1d0b6598661c5d0acecaf24806f4d200477f1514",
+    "index_name": "SPY",
+    "index_day_pct": -1.8727315383447716,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the SELL entry at **261.03** is disorderly: the last 12 candles show a choppy, sideways structure with no clear directional close. The 11:40 candle closed at **261.06** (entry +0.03), but the low of **260.97** suggests exhaustion rather than a fresh downside impulse. Volume ratio (1.45) is neutral, and the RSI (39.36) is not extreme, limiting conviction. The stop at **262.58** (1.5 ATR) is tight, and the target (**257.16**, 3.75 ATR) is aggressive for the remaining **257 minutes** (SPY -1.87% day move aligns, but JNJ lacks momentum).",
+      "macro": "No macro context provided; relying solely on structure.",
+      "risk": "No earnings risk today/tomorrow. However, the lack of a clean pullback structure and proximity to close (257 minutes) make this a low-probability setup. A valid entry would require a break below **260.97** with follow-through volume."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
