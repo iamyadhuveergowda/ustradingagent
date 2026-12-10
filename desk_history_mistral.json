@@ -5395,5 +5395,61 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-121724-JPM",
+    "signal_time": "2026-12-10T12:17:24-05:00",
+    "judged_at": "2026-12-10T12:17:48-05:00",
+    "age_min": 0.4,
+    "ticker": "JPM",
+    "action": "SELL",
+    "entry": 306.1,
+    "stop": 308.43,
+    "target": 300.28,
+    "qty": 128,
+    "setup_hash": "0b011983dd6094aa935084aebdb671165fcd5f28",
+    "index_name": "SPY",
+    "index_day_pct": -2.023847310967274,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price is approaching the entry at 306.10 with a choppy, sideways structure in the last 12 candles. The 11:50 candle shows a spike high at 306.59 but closes near the low, suggesting exhaustion rather than a fresh pullback. The 12:10 candle closes at 306.31, below the 12:05 high of 307.05, indicating a lack of follow-through momentum. The RSI (36.67) is neutral, not signaling oversold conditions. The stop at 308.43 is 2.1 ATR away, which is reasonable, but the target (300.28) is 5.7 ATR away, making the reward:risk (2.5) less compelling given the lack of clear directional structure.",
+      "macro": "SPY's -2.02% day move aligns with the SELL action, but the intraday structure lacks conviction for a short entry at this juncture.",
+      "risk": ""
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-121724-JPM",
+    "signal_time": "2026-12-10T12:17:24-05:00",
+    "judged_at": "2026-12-10T12:17:48-05:00",
+    "age_min": 0.4,
+    "ticker": "MS",
+    "action": "SELL",
+    "entry": 164.38,
+    "stop": 165.89,
+    "target": 160.61,
+    "qty": 239,
+    "setup_hash": "d397303ea3f65129546af760383bcc6d35d7adab",
+    "index_name": "SPY",
+    "index_day_pct": -2.023847310967274,
+    "verdict": "GO",
+    "confidence": 75,
+    "trigger": "Entry on a close below 164.38 with a stop at 165.89",
+    "notes": {
+      "technical": "Price is testing the entry level at 164.38 with a more orderly pullback structure compared to JPM. The 11:45 candle closes at 164.14, and the 12:00 candle shows a higher low at 164.51 before pulling back to 164.38 at 12:15. The RSI (38.34) is slightly lower than JPM’s, indicating a marginally more bearish bias. The stop at 165.89 is 1.5 ATR away, and the target (160.61) is 3.75 ATR away, offering a reward:risk of 2.5. The volume ratio (1.35) is slightly elevated, suggesting some participation in the pullback.",
+      "macro": "SPY's -2.02% day move supports the SELL action, and the intraday structure shows a more defined pullback than JPM.",
+      "risk": ""
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
