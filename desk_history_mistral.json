@@ -5451,5 +5451,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-124647-V",
+    "signal_time": "2026-12-10T12:46:47-05:00",
+    "judged_at": "2026-12-10T12:47:59-05:00",
+    "age_min": 1.2,
+    "ticker": "V",
+    "action": "SELL",
+    "entry": 431.73,
+    "stop": 433.73,
+    "target": 426.72,
+    "qty": 91,
+    "setup_hash": "fbdb4c8968ae251a94ffdac7751e131ba440184e",
+    "index_name": "SPY",
+    "index_day_pct": -2.147362029229525,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price is approaching the entry at 431.73 with a directional close (12:45 candle) but lacks a clear pullback structure. The last 5-minute candle (12:45) closed near the entry level, and the prior candles show a choppy, sideways consolidation with no definitive exhaustion or momentum. The RSI (38.68) is neutral, not extreme, and does not support a strong SELL thesis. The stop at 433.73 is 1.5 ATR away, but the target (426.72) is 3.75 ATR away, which is aggressive given the 194 minutes left in the session. The reward:risk ratio of 2.5 is mathematically appealing, but the lack of a clear entry trigger (e.g., break of structure, volume spike, or exhaustion) makes this a high-risk setup.",
+      "macro": "SPY's -2.15% day move aligns with the SELL thesis, but intraday structure is more critical for a short entry. Without a clear breakdown or exhaustion signal, the trade lacks conviction.",
+      "risk": "No earnings or macro risks identified for V today or tomorrow. However, the lack of a defined entry trigger and the choppy structure increase the risk of a false break or whipsaw into the close."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
