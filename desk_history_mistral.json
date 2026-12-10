@@ -5367,5 +5367,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-121235-NOW",
+    "signal_time": "2026-12-10T12:12:35-05:00",
+    "judged_at": "2026-12-10T12:13:41-05:00",
+    "age_min": 1.1,
+    "ticker": "NOW",
+    "action": "SELL",
+    "entry": 80.86,
+    "stop": 81.87,
+    "target": 78.32,
+    "qty": 487,
+    "setup_hash": "27a6cfbca7a7c1853e0d552a69e4a2bba174a708",
+    "index_name": "SPY",
+    "index_day_pct": -1.9624349650156674,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the SELL entry at **80.86** is shallow and lacks clear exhaustion: the last 12 candles show a choppy but sideways structure with no definitive breakdown. The **11:55-12:05** candles (highs of **81.43** and **81.31**) suggest resistance near **81.15-81.25**, and the **12:10** candle closes exactly at the entry (**80.86**), implying a lack of momentum. The **vol_ratio (1.38)** is mildly bullish, and the **RSI (39.14)** is neutral, not oversold. The **stop (81.87)** is **1.49 ATR** away, but the **target (78.32)** is **3.76 ATR** away—feasible given **228 minutes left**, but the structure does not justify the risk. The **reward:risk (2.51)** is attractive, but the entry is not high-probability.",
+      "macro": "SPY’s **-1.96%** day move aligns with the SELL thesis, but intraday geometry (lack of clear breakdown) outweighs this. No macro risks are present.",
+      "risk": "No earnings or results risks today/tomorrow for NOW. However, the **12:10 candle’s flat close** at entry suggests hesitation, and the **11:45 spike to 81.15** (after a **80.81** low) hints at residual bullishness. A valid entry would require a **break below 80.70** with follow-through volume to confirm exhaustion."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
