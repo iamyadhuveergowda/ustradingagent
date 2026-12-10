@@ -1,30 +1,22 @@
 {
-  "signal_id": "20261210-125643-JNJ",
-  "generated_at": "2026-12-10T12:56:43.681332-05:00",
-  "spy_day_pct": -2.2743268792867912,
+  "signal_id": "20261210-125903-JNJ",
+  "generated_at": "2026-12-10T12:59:03.553687-05:00",
+  "spy_day_pct": -2.3005478809290456,
   "candidates": [
     {
       "ticker": "JNJ",
       "signal": "SELL",
-      "ltp": 260.31,
-      "stop": 261.6,
-      "target": 257.07,
+      "ltp": 260.62,
+      "stop": 261.91,
+      "target": 257.38,
       "qty": 151,
       "indicators": {
         "rsi": 38.11,
         "atr": 0.8626,
         "vol_ratio": 1.37
       },
-      "scout_reason": "SPY -2.27% aligns with SELL",
+      "scout_reason": "SPY -2.30% aligns with SELL",
       "candles_5m": [
-        [
-          "11:15",
-          260.87,
-          261.16,
-          260.87,
-          261.16,
-          1668
-        ],
         [
           "11:20",
           261.26,
@@ -176,12 +168,20 @@
           260.23,
           260.31,
           2177
+        ],
+        [
+          "12:55",
+          260.38,
+          260.62,
+          260.37,
+          260.62,
+          532
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-10T12:56:44.407248-05:00"
+      "outcome_at": "2026-12-10T12:59:04.476194-05:00"
     }
   ]
 }
