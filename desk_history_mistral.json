@@ -5339,5 +5339,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-120241-TSLA",
+    "signal_time": "2026-12-10T12:02:41-05:00",
+    "judged_at": "2026-12-10T12:02:59-05:00",
+    "age_min": 0.3,
+    "ticker": "TSLA",
+    "action": "SELL",
+    "entry": 351.7,
+    "stop": 355.72,
+    "target": 341.66,
+    "qty": 111,
+    "setup_hash": "c193f36a86a7f90ec539743e187374ec195d4ced",
+    "index_name": "SPY",
+    "index_day_pct": -1.8465105367025014,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the SELL entry at **351.7** is disorderly: the 11:40 candle closed at **351.07** (below the 11:35 low of **350.82**), and the 11:45 candle closed at **350.62** (near the 11:40 low of **351.02**), indicating exhaustion rather than a healthy retracement. The 12:00 candle closed at **351.7**, but the high of **351.79** is only **0.09 above the entry**, suggesting weak follow-through. Volume ratio (**1.91**) is elevated but not confirmatory. The stop at **355.72** is **4.02 ATR away**, which is aggressive given the lack of structural clarity. The target (**341.66**) is **3.75 ATR away**, but with **238 minutes left**, the move would require **~1.5 ATR/hour**, which is unrealistic for a stock this volatile without a catalyst. The RSI (**42.91**) is neutral, not overbought, but the lack of a clear pullback structure weakens the case.",
+      "macro": "SPY’s **-1.85%** day move aligns with the SELL thesis, but TSLA’s individual structure is insufficient to override the technical red flags.",
+      "risk": "No earnings risk, but the trade lacks a high-probability setup. The stop is too far from entry for the current structure, and the target assumes an aggressive move without confirmation."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
