@@ -5507,5 +5507,33 @@
     "outcome": "STOP",
     "outcome_r": -1.0,
     "outcome_at": "2026-12-11T06:08:38-05:00"
+  },
+  {
+    "signal_id": "20261211-113625-JPM",
+    "signal_time": "2026-12-11T11:36:25-05:00",
+    "judged_at": "2026-12-11T11:37:31-05:00",
+    "age_min": 1.1,
+    "ticker": "JPM",
+    "action": "BUY",
+    "entry": 306.21,
+    "stop": 304.43,
+    "target": 310.67,
+    "qty": 128,
+    "setup_hash": "7cd44edb9117981f6e2d208d8d2c6caf115fb9c4",
+    "index_name": "SPY",
+    "index_day_pct": 1.033448476836252,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price is in a tight range (305.82–307.10) with no clear exhaustion or momentum into the 306.21 entry. The last 12 candles show a sideways grind with directional closes but no decisive breakout or breakdown. Volume ratio (1.97) is neutral, and RSI (57.33) is neither overbought nor oversold. The pullback to entry lacks urgency, and the stop (304.43) is 1.5 ATR away, which is wide for a midday intraday setup. Geometry favors a tighter stop or a wait for a clearer structure (e.g., break of 306.60 with follow-through).",
+      "macro": "SPY +1.03% aligns with the BUY thesis, but JPM’s relative lack of participation in the broader market move (no clear extension or exhaustion) weakens the case. No macro catalysts are visible.",
+      "risk": "No earnings or results risk today/tomorrow. Feasibility is TIGHT due to 3.75 ATR target distance (~4.45 points) in 264 minutes (~4.4 hours), which is aggressive for a midday entry without a catalyst. Stop is 1.5 ATR (~1.78 points) away, offering a 2.51:1 reward:risk but with limited room for error."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
