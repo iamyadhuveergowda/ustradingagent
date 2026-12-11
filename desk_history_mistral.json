@@ -5563,5 +5563,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261211-123545-GS",
+    "signal_time": "2026-12-11T12:35:45-05:00",
+    "judged_at": "2026-12-11T12:37:10-05:00",
+    "age_min": 1.4,
+    "ticker": "GS",
+    "action": "BUY",
+    "entry": 802.57,
+    "stop": 797.47,
+    "target": 815.32,
+    "qty": 49,
+    "setup_hash": "ef72a2715cda6807a3757ba91347b404c78ac0e2",
+    "index_name": "SPY",
+    "index_day_pct": 0.7946323226292404,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price action shows a choppy, sideways structure with no clear directional momentum into the entry at 802.57. The 12:25 candle (801.39-802.93) closed near its high, but the 12:30 candle (802.57 close) is a doji-like candle with minimal volume (625) and a tight range, suggesting indecision. The pullback from the 12:25 high to the entry lacks conviction, and the RSI (58.62) is neutral, not signaling oversold conditions. The target (815.32) is **3.75 ATR** away, which is aggressive for the remaining 205 minutes (3.4 hours) and aligns poorly with the lack of a strong breakout structure. The stop (797.47) is **1.5 ATR** below, which is reasonable but does not justify the risk given the weak setup.",
+      "macro": "SPY's +0.79% day move aligns with the BUY thesis, but GS lacks a clear leadership signal relative to the broader market. The vol_ratio (1.51) is slightly elevated but not exceptional, and the volume profile does not confirm a strong directional bias.",
+      "risk": "No earnings risk detected. However, the trade's reward:risk (2.5) is skewed by the aggressive target, which may not be achievable in the remaining session given the lack of momentum. The structure is too tentative for a GO, even with SPY alignment."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
