@@ -5336,9 +5336,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-11T06:08:38-05:00"
   },
   {
     "signal_id": "20261210-120241-TSLA",
@@ -5364,9 +5364,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.13,
+    "outcome_at": "2026-12-11T06:08:38-05:00"
   },
   {
     "signal_id": "20261210-121235-NOW",
@@ -5392,9 +5392,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.85,
+    "outcome_at": "2026-12-11T06:08:38-05:00"
   },
   {
     "signal_id": "20261210-121724-JPM",
@@ -5420,9 +5420,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.32,
+    "outcome_at": "2026-12-11T06:08:38-05:00"
   },
   {
     "signal_id": "20261210-121724-JPM",
@@ -5448,9 +5448,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.37,
+    "outcome_at": "2026-12-11T06:08:38-05:00"
   },
   {
     "signal_id": "20261210-124647-V",
@@ -5476,9 +5476,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.61,
+    "outcome_at": "2026-12-11T06:08:38-05:00"
   },
   {
     "signal_id": "20261210-131549-PEP",
@@ -5504,8 +5504,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-11T06:08:38-05:00"
   }
 ]
