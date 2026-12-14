@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261214-122142-WMT",
-  "generated_at": "2026-12-14T12:21:42.783164-05:00",
-  "spy_day_pct": -0.5330686893031815,
+  "signal_id": "20261214-122413-WMT",
+  "generated_at": "2026-12-14T12:24:13.728952-05:00",
+  "spy_day_pct": -0.5047139717870645,
   "candidates": [
     {
       "ticker": "WMT",
       "signal": "SELL",
-      "ltp": 122.3,
-      "stop": 122.99,
-      "target": 120.56,
-      "qty": 322,
+      "ltp": 122.41,
+      "stop": 123.11,
+      "target": 120.67,
+      "qty": 321,
       "indicators": {
         "rsi": 36.11,
         "atr": 0.4635,
         "vol_ratio": 1.91
       },
-      "scout_reason": "SPY -0.53% aligns with SELL",
+      "scout_reason": "SPY -0.50% aligns with SELL",
       "candles_5m": [
         [
           "10:45",
@@ -172,30 +172,30 @@
         [
           "12:20",
           122.24,
-          122.3,
+          122.43,
           122.24,
-          122.3,
-          1931
+          122.39,
+          3254
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-14T12:21:46.082628-05:00"
+      "outcome_at": "2026-12-14T12:24:15.205172-05:00"
     },
     {
       "ticker": "CVX",
       "signal": "SELL",
-      "ltp": 197.21,
-      "stop": 198.2,
-      "target": 194.73,
+      "ltp": 197.33,
+      "stop": 198.32,
+      "target": 194.85,
       "qty": 199,
       "indicators": {
         "rsi": 37.13,
         "atr": 0.6609,
         "vol_ratio": 1.45
       },
-      "scout_reason": "SPY -0.53% aligns with SELL",
+      "scout_reason": "SPY -0.50% aligns with SELL",
       "candles_5m": [
         [
           "10:45",
@@ -352,16 +352,16 @@
         [
           "12:20",
           197.21,
+          197.48,
           197.21,
-          197.21,
-          197.21,
-          657
+          197.33,
+          1448
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-14T12:21:46.082648-05:00"
+      "outcome_at": "2026-12-14T12:24:15.205189-05:00"
     }
   ]
 }
