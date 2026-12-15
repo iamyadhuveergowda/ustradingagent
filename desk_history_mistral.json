@@ -5616,9 +5616,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-15T10:41:39-05:00"
   },
   {
     "signal_id": "20261214-122142-WMT",
@@ -5644,9 +5644,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.34,
+    "outcome_at": "2026-12-15T10:41:39-05:00"
   },
   {
     "signal_id": "20261214-132230-NFLX",
@@ -5672,8 +5672,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.08,
+    "outcome_at": "2026-12-15T10:41:39-05:00"
   }
 ]
