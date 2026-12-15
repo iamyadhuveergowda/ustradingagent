@@ -5815,5 +5815,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-131556-DIS",
+    "signal_time": "2026-12-15T13:15:56-05:00",
+    "judged_at": "2026-12-15T13:17:02-05:00",
+    "age_min": 1.1,
+    "ticker": "DIS",
+    "action": "SELL",
+    "entry": 131.08,
+    "stop": 131.72,
+    "target": 129.48,
+    "qty": 300,
+    "setup_hash": "3c8d42f7d0c9deef99c54afdc2577438fdbc2f6b",
+    "index_name": "SPY",
+    "index_day_pct": -0.5298250645253709,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the SELL entry at 131.08 lacks clear directional exhaustion or an orderly structure. The last 12 candles show a choppy, sideways consolidation with no definitive breakdown below key levels (e.g., 130.81). The 13:10 candle closed at the entry price (131.08) but with a high of 131.19, indicating indecision. The RSI (49.53) is neutral, and the volume ratio (1.66) does not confirm a strong directional move. The stop at 131.72 is 1.5 ATR away, which is reasonable, but the target (129.48) is 3.76 ATR away—aggressive for the remaining 165 minutes (13:15-16:00 ET). The reward:risk (2.5) is mathematically appealing, but the lack of a clear breakdown or exhaustion pattern undermines the trade's validity.",
+      "macro": "The SPY day move (-0.53%) aligns with the SELL thesis, but intraday momentum is weak. No macro catalyst is present to justify a forced short entry without stronger structure.",
+      "risk": "No earnings risk today or tomorrow for DIS. However, the trade's feasibility is TIGHT due to the target's distance (3.76 ATR) and the limited time remaining (165 minutes). The lack of a clear trigger or breakdown pattern increases the risk of a false entry or whipsaw."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
