@@ -5731,5 +5731,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-122443-TMO",
+    "signal_time": "2026-12-15T12:24:43-05:00",
+    "judged_at": "2026-12-15T12:26:02-05:00",
+    "age_min": 1.3,
+    "ticker": "ABT",
+    "action": "SELL",
+    "entry": 102.6,
+    "stop": 103.07,
+    "target": 101.43,
+    "qty": 383,
+    "setup_hash": "24c19243519e5bfb3c3167aa140271c4be5ad22a",
+    "index_name": "SPY",
+    "index_day_pct": -0.6416690564955582,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the SELL entry at 102.60 is shallow and lacks clear directional exhaustion. The last 12 candles show a choppy, sideways structure with no definitive breakdown or rejection of higher timeframe resistance. The 12:20 candle closed flat at 102.60, failing to confirm a bearish close below the entry level. The RSI (39.46) is neutral, not extreme, and the volume ratio (1.36) does not indicate a strong directional shift. The stop at 103.07 (1.51 ATR) is tight, and the target (101.43, 3.76 ATR) is ambitious for the remaining 216 minutes (3.6 hours) given the lack of momentum.",
+      "macro": "SPY’s -0.64% day move aligns with the SELL thesis, but ABT’s structure does not reflect a strong intraday bearish regime. The lack of a clear breakdown or exhaustion pattern limits conviction.",
+      "risk": "No earnings risk today or tomorrow. However, the trade’s feasibility is TIGHT due to the stop distance (1.51 ATR) and the target’s distance (3.76 ATR) relative to the remaining session. The reward:risk (2.49) is mathematically favorable, but the lack of structural confirmation reduces practical feasibility."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
