@@ -5675,5 +5675,61 @@
     "outcome": "CLOSE",
     "outcome_r": -0.08,
     "outcome_at": "2026-12-15T10:41:39-05:00"
+  },
+  {
+    "signal_id": "20261215-120242-V",
+    "signal_time": "2026-12-15T12:02:42-05:00",
+    "judged_at": "2026-12-15T12:03:03-05:00",
+    "age_min": 0.3,
+    "ticker": "V",
+    "action": "SELL",
+    "entry": 422.24,
+    "stop": 423.92,
+    "target": 418.01,
+    "qty": 93,
+    "setup_hash": "cacb184e0e4826535deaf9d1d839071880beb329",
+    "index_name": "SPY",
+    "index_day_pct": -0.39575566389446387,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price is approaching the entry level (422.24) with a choppy, sideways structure in the last 12 candles. The 11:55 candle closed near its low (422.33), but the 12:00 candle closed near its high (422.27), indicating indecision. The RSI (35.42) suggests oversold conditions, but the lack of a clear directional close or momentum into the entry (422.24) weakens the case. The stop (423.92) is 1.5 ATR away, but the target (418.01) is 3.77 ATR away, which is tight for the remaining session (238 minutes). The pullback lacks conviction, and the volume ratio (1.27) does not strongly support a directional move.",
+      "macro": "SPY's day move (-0.40%) aligns with the SELL action, but the intraday structure of V does not reflect a strong bearish momentum.",
+      "risk": "No earnings risk detected. However, the trade's feasibility is TIGHT due to the target distance (3.77 ATR) and limited time to close (238 minutes)."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-120242-V",
+    "signal_time": "2026-12-15T12:02:42-05:00",
+    "judged_at": "2026-12-15T12:03:03-05:00",
+    "age_min": 0.3,
+    "ticker": "TMO",
+    "action": "SELL",
+    "entry": 666.31,
+    "stop": 670.37,
+    "target": 656.15,
+    "qty": 59,
+    "setup_hash": "1bc6ac2b5b59aea4106f7483c5d5b09d5a780e4d",
+    "index_name": "SPY",
+    "index_day_pct": -0.39575566389446387,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break below 665.00 with volume confirmation",
+    "notes": {
+      "technical": "Price is in a tight range (664.69-666.66) with no clear directional bias in the last 12 candles. The 11:55 candle closed near its low (665.73), but the 12:00 candle closed near its high (666.31), indicating a lack of momentum. The RSI (46.63) is neutral, and the volume ratio (2.1) is elevated but not decisive. The stop (670.37) is 1.5 ATR away, while the target (656.15) is 3.75 ATR away, which is tight for the remaining session (238 minutes). The pullback lacks a clear structure or exhaustion signal.",
+      "macro": "SPY's day move (-0.40%) aligns with the SELL action, but TMO's intraday structure does not reflect a strong bearish momentum or exhaustion.",
+      "risk": "No earnings risk detected. Feasibility is TIGHT due to the target distance (3.75 ATR) and limited time to close (238 minutes). A break below 665.00 with volume could validate the setup, but current structure is inconclusive."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
