@@ -5787,5 +5787,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-124426-UNH",
+    "signal_time": "2026-12-15T12:44:26-05:00",
+    "judged_at": "2026-12-15T12:47:07-05:00",
+    "age_min": 2.7,
+    "ticker": "UNH",
+    "action": "SELL",
+    "entry": 336.46,
+    "stop": 338.26,
+    "target": 331.95,
+    "qty": 117,
+    "setup_hash": "c1643d8c3983160d3f03658a485100015f8d114d",
+    "index_name": "SPY",
+    "index_day_pct": -0.6983080011471186,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price action shows a choppy, sideways structure with no clear exhaustion or momentum into the SELL entry at 336.46. The last 12 candles exhibit a tight range (335.94-337.69) with no decisive break or rejection of higher timeframe resistance. The pullback to entry is not orderly—it is a shallow dip with a directional close (12:40 candle) but lacks a strong impulse or volume spike to confirm exhaustion. Stop at 338.26 (1.5 ATR) is reasonable, but the target (331.95, 3.75 ATR) feels ambitious given the lack of structural breakdown and only 196 minutes left in the session. The RSI (36.56) is neutral and does not signal overbought/oversold extremes.",
+      "macro": "SPY’s -0.70% day move aligns with the SELL thesis, but UNH’s relative weakness is not yet confirmed by a clear structural breakdown. The lack of a broader market regime signal (e.g., SPY below key moving averages) weakens the trade’s macro context.",
+      "risk": "No earnings or results risk identified for UNH. However, the trade’s feasibility is **TIGHT** due to the target being 3.75 ATR away with only 196 minutes left. The reward:risk (2.51) is mathematically attractive, but the lack of conviction in the structure makes it risky to execute. A valid GO would require a break below 336.10 (12:15 low) with increased volume and a clear impulse toward the stop."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
