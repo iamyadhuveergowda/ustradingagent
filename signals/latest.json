@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261215-123205-PFE",
-  "generated_at": "2026-12-15T12:32:05.533409-05:00",
-  "spy_day_pct": -0.6366504158302181,
+  "signal_id": "20261215-123448-PFE",
+  "generated_at": "2026-12-15T12:34:48.578104-05:00",
+  "spy_day_pct": -0.6237453398336712,
   "candidates": [
     {
       "ticker": "PFE",
       "signal": "SELL",
-      "ltp": 26.73,
-      "stop": 26.97,
-      "target": 26.12,
-      "qty": 1473,
+      "ltp": 26.75,
+      "stop": 26.98,
+      "target": 26.16,
+      "qty": 1472,
       "indicators": {
         "rsi": 39.11,
-        "atr": 0.161,
+        "atr": 0.1567,
         "vol_ratio": 2.26
       },
-      "scout_reason": "SPY -0.64% aligns with SELL",
+      "scout_reason": "SPY -0.62% aligns with SELL",
       "candles_5m": [
         [
           "10:55",
@@ -172,16 +172,16 @@
         [
           "12:30",
           26.71,
-          26.73,
+          26.75,
           26.71,
-          26.73,
-          3943
+          26.75,
+          36204
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-15T12:32:06.296076-05:00"
+      "outcome_at": "2026-12-15T12:34:49.471660-05:00"
     }
   ]
 }
