@@ -5700,9 +5700,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.52,
+    "outcome_at": "2026-12-16T04:37:11-05:00"
   },
   {
     "signal_id": "20261215-120242-V",
@@ -5728,9 +5728,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.9,
+    "outcome_at": "2026-12-16T04:37:11-05:00"
   },
   {
     "signal_id": "20261215-122443-TMO",
@@ -5756,9 +5756,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-16T04:37:11-05:00"
   },
   {
     "signal_id": "20261215-123448-PFE",
@@ -5784,9 +5784,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.48,
+    "outcome_at": "2026-12-16T04:37:11-05:00"
   },
   {
     "signal_id": "20261215-124426-UNH",
@@ -5812,9 +5812,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-16T04:37:11-05:00"
   },
   {
     "signal_id": "20261215-131556-DIS",
@@ -5840,8 +5840,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 2.14,
+    "outcome_at": "2026-12-16T04:37:11-05:00"
   }
 ]
