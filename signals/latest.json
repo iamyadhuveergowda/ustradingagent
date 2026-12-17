@@ -1,7 +1,7 @@
 {
-  "signal_id": "20261217-122754-HON",
-  "generated_at": "2026-12-17T12:27:54.162756-05:00",
-  "spy_day_pct": 2.7351998965680657,
+  "signal_id": "20261217-123018-HON",
+  "generated_at": "2026-12-17T12:30:18.672589-05:00",
+  "spy_day_pct": 2.7603396014997674,
   "candidates": [
     {
       "ticker": "HON",
@@ -15,7 +15,7 @@
         "atr": 0.8877,
         "vol_ratio": 4.73
       },
-      "scout_reason": "SPY +2.74% aligns with BUY",
+      "scout_reason": "SPY +2.76% aligns with BUY",
       "candles_5m": [
         [
           "10:50",
@@ -180,8 +180,8 @@
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T12:27:54.778227-05:00"
+      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 12:05 (vol 15565) showed supply into highs, opposing BUY; NEWS_CONTRADICTION: BNP Paribas lowered price target to $230 from $240, a downgrade con",
+      "outcome_at": "2026-12-17T12:30:24.869119-05:00"
     }
   ]
 }
