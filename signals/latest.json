@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261217-122259-SBUX",
-  "generated_at": "2026-12-17T12:22:59.032801-05:00",
-  "spy_day_pct": 2.786197583715215,
+  "signal_id": "20261217-122523-SBUX",
+  "generated_at": "2026-12-17T12:25:23.939651-05:00",
+  "spy_day_pct": 2.74525577854075,
   "candidates": [
     {
       "ticker": "SBUX",
       "signal": "BUY",
-      "ltp": 102.42,
-      "stop": 101.74,
-      "target": 104.14,
-      "qty": 384,
+      "ltp": 102.28,
+      "stop": 101.6,
+      "target": 104.0,
+      "qty": 385,
       "indicators": {
         "rsi": 56.76,
         "atr": 0.4585,
         "vol_ratio": 1.37
       },
-      "scout_reason": "SPY +2.79% aligns with BUY",
+      "scout_reason": "SPY +2.75% aligns with BUY",
       "candles_5m": [
         [
           "10:45",
@@ -172,16 +172,16 @@
         [
           "12:20",
           102.35,
-          102.39,
-          102.33,
-          102.39,
-          1686
+          102.5,
+          102.25,
+          102.25,
+          5170
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T12:23:00.379605-05:00"
+      "outcome_at": "2026-12-17T12:25:24.950173-05:00"
     }
   ]
 }
