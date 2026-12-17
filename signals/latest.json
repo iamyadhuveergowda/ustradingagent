@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261217-125210-UNH",
-  "generated_at": "2026-12-17T12:52:10.650725-05:00",
-  "spy_day_pct": 2.950683081696853,
+  "signal_id": "20261217-125440-UNH",
+  "generated_at": "2026-12-17T12:54:40.441331-05:00",
+  "spy_day_pct": 2.942063754291709,
   "candidates": [
     {
       "ticker": "UNH",
       "signal": "BUY",
-      "ltp": 347.53,
-      "stop": 344.93,
-      "target": 354.02,
+      "ltp": 347.44,
+      "stop": 344.84,
+      "target": 353.93,
       "qty": 113,
       "indicators": {
         "rsi": 59.01,
         "atr": 1.7306,
         "vol_ratio": 1.64
       },
-      "scout_reason": "SPY +2.95% aligns with BUY",
+      "scout_reason": "SPY +2.94% aligns with BUY",
       "candles_5m": [
         [
           "11:15",
@@ -173,15 +173,15 @@
           "12:50",
           347.53,
           347.59,
-          347.49,
-          347.51,
-          1025
+          347.27,
+          347.44,
+          2940
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T12:52:11.239251-05:00"
+      "outcome_at": "2026-12-17T12:54:41.183281-05:00"
     }
   ]
 }
