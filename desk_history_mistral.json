@@ -5843,5 +5843,33 @@
     "outcome": "CLOSE",
     "outcome_r": 2.14,
     "outcome_at": "2026-12-16T04:37:11-05:00"
+  },
+  {
+    "signal_id": "20261217-122523-SBUX",
+    "signal_time": "2026-12-17T12:25:23-05:00",
+    "judged_at": "2026-12-17T12:26:29-05:00",
+    "age_min": 1.1,
+    "ticker": "SBUX",
+    "action": "BUY",
+    "entry": 102.28,
+    "stop": 101.6,
+    "target": 104.0,
+    "qty": 385,
+    "setup_hash": "76511a24a68b8ceb30727e82227d2f1c5df05224",
+    "index_name": "SPY",
+    "index_day_pct": 2.74525577854075,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback to the entry (102.28) is disorderly: the 12:15 candle shows a sharp drop to 102.22 before recovering, suggesting exhaustion rather than a healthy retracement. The 12:20 candle closed at 102.25 with a lower high (102.35) and lower low (102.25), forming a bearish engulfing pattern. Volume ratio (1.37) is not extreme, but the lack of a clear directional close on the pullback weakens the case. Stop distance (1.48 ATR) is reasonable, but the target (104.0) feels ambitious given the remaining session time (215 minutes) and SPY's 2.75% move. The RSI (56.76) is neutral, not overbought or oversold, reducing urgency.",
+      "macro": "SPY's +2.75% move aligns with the BUY thesis, but the intraday structure of SBUX does not support a high-conviction entry at this juncture. The trade direction is regime-friendly, but the technical setup is lacking.",
+      "risk": "No earnings risk detected. However, the lack of a clean pullback structure and the potential for a late-session reversal (given the time left) make this a higher-risk entry than the reward suggests."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
