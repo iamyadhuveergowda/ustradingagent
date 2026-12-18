@@ -5927,5 +5927,33 @@
     "outcome": "STOP",
     "outcome_r": -1.0,
     "outcome_at": "2026-12-17T19:58:59-05:00"
+  },
+  {
+    "signal_id": "20261218-123057-MCD",
+    "signal_time": "2026-12-18T12:30:57-05:00",
+    "judged_at": "2026-12-18T12:34:03-05:00",
+    "age_min": 3.1,
+    "ticker": "MCD",
+    "action": "BUY",
+    "entry": 283.87,
+    "stop": 282.73,
+    "target": 286.71,
+    "qty": 138,
+    "setup_hash": "a4583915ad2d84103c2b412c5f96424afedfdd07",
+    "index_name": "SPY",
+    "index_day_pct": 1.2474446159622725,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price is testing a lower low at 283.81 (12:25 candle) and the entry at 283.87 is near the session lows. The pullback lacks clear orderliness: the 12:15-12:25 candles show erratic volume spikes (vol_ratio 1.87) and a directional close below the prior candle's low, suggesting exhaustion rather than a healthy pullback. The RSI (58.26) is neutral but not extreme, and the stop (282.73) is 1.6 ATR away, which is reasonable but tight given the lack of structural clarity. The target (286.71) is 3.99 ATR away, offering a 2.49:1 reward:risk ratio, but the geometry is questionable due to the weak structure.",
+      "macro": "SPY's +1.25% day move aligns with the BUY thesis, but intraday momentum is fading into the close. The trade direction is regime-friendly, but the lack of a clean pullback structure outweighs this.",
+      "risk": "No earnings risk today or tomorrow. However, the trade's feasibility is borderline due to the 210 minutes left to close: a 2.49:1 reward:risk setup is tight for a midday entry without stronger confirmation. The erratic volume and lack of orderliness increase the risk of a false breakout."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
