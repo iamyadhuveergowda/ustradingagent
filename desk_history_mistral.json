@@ -6151,5 +6151,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261218-133614-CSCO",
+    "signal_time": "2026-12-18T13:36:14-05:00",
+    "judged_at": "2026-12-18T13:39:18-05:00",
+    "age_min": 3.1,
+    "ticker": "CSCO",
+    "action": "BUY",
+    "entry": 131.12,
+    "stop": 130.09,
+    "target": 133.69,
+    "qty": 300,
+    "setup_hash": "8c398702ef59d5b48fb7a9e1b32a8e16158a3cf7",
+    "index_name": "SPY",
+    "index_day_pct": 1.020762929895548,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the entry at 131.12 is disorderly and lacks a clear directional close. The 13:25 candle shows a spike high at 130.89 but closes at 130.84, failing to hold above the entry level. The 13:30 candle attempts to rally but closes near its low, indicating weak follow-through. Volume spikes at 13:25 and 13:30 suggest exhaustion rather than accumulation. The stop at 130.09 (1.5 ATR) is tight, and the target of 133.69 (3.75 ATR) may be unrealistic given the remaining 144 minutes (13:36 ET) and SPY's modest +1.02% day move. The RSI (54.22) is neutral, not extreme, but the lack of structural support weakens the case.",
+      "macro": "No macro context provided; relying solely on structure and geometry.",
+      "risk": "No earnings risk today or tomorrow. However, the trade direction (BUY) aligns with SPY's +1.02% day move, but the technical setup is too weak for a GO."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
