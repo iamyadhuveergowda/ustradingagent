@@ -1163,5 +1163,62 @@
     },
     "breakeven_price": 392.77,
     "exit_time": "2026-11-11T15:51:50-05:00"
+  },
+  {
+    "trade_id": "20261218130546-MCD",
+    "date": "2026-12-18",
+    "ticker": "MCD",
+    "action": "BUY",
+    "qty": 139,
+    "remaining_qty": 139,
+    "locked_margin_per_share": 283.39,
+    "partial_booked": false,
+    "entry": 283.39,
+    "sl": 282.26,
+    "initial_sl": 282.26,
+    "tgt": 286.23,
+    "open": 282.81,
+    "high": 283.5,
+    "low": 282.81,
+    "close": 283.45,
+    "time": "13:05:46",
+    "time_iso": "2026-12-18T13:05:46.245958-05:00",
+    "status": "OPEN ⏳",
+    "exit_price": null,
+    "net_pnl": 0.0,
+    "rationale": "BULL: Entry at 283.2 sits just above VWAP (282.91) with a stop 1.13 below entry, target 286.04 is 2.84 points (≈4.13 ATR) away, expected travel 2.98 points exceeds the target, and positive news of a new location supports upside; RSI is neutral. BEAR: Target sits 0.97 above the session high (285.07) requiring a fresh high, and only 169 min remain; while expected travel marginally covers the distance, the recent 5‑min candles show a flat range and no strong momentum, reducing conviction. VERDICT: ",
+    "events": [
+      {
+        "time": "2026-12-18T13:05:46-05:00",
+        "type": "ENTRY",
+        "text": "PAPER BUY 139 @ $283.39"
+      }
+    ],
+    "mode": "PAPER",
+    "last_price": 283.39,
+    "atr": 0.6879,
+    "breakeven_set": false,
+    "mfe_r": 0.0,
+    "mae_r": 0.0,
+    "spy_pct": 0.96,
+    "vol_ratio": 5.58,
+    "rvol": 0.78,
+    "rule_version": "us_v2.14.1",
+    "vol_mode": "ratio",
+    "entry_brokerage_remaining": 0.0,
+    "charges": {},
+    "pnl_by_date": {},
+    "orders": {
+      "entry": {
+        "id": "e85ca152-564c-4048-b511-676ea319d8f8",
+        "status": "OrderStatus.PENDING_NEW",
+        "submitted_at": "2026-12-18 18:05:26.219672+00:00"
+      },
+      "stop": {
+        "id": "64995ab5-3ca0-4056-914a-fb1c73e6c2db",
+        "status": "OrderStatus.PENDING_NEW"
+      }
+    },
+    "breakeven_price": 283.44
   }
 ]
