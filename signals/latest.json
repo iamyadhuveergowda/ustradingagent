@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261218-124757-DIS",
-  "generated_at": "2026-12-18T12:47:57.166524-05:00",
-  "spy_day_pct": 1.0124188187519954,
+  "signal_id": "20261218-125026-DIS",
+  "generated_at": "2026-12-18T12:50:26.860406-05:00",
+  "spy_day_pct": 0.9637448370812229,
   "candidates": [
     {
       "ticker": "DIS",
       "signal": "BUY",
-      "ltp": 129.21,
-      "stop": 128.58,
-      "target": 130.77,
+      "ltp": 129.18,
+      "stop": 128.56,
+      "target": 130.74,
       "qty": 304,
       "indicators": {
         "rsi": 56.49,
         "atr": 0.4166,
         "vol_ratio": 1.3
       },
-      "scout_reason": "SPY +1.01% aligns with BUY",
+      "scout_reason": "SPY +0.96% aligns with BUY",
       "candles_5m": [
         [
           "11:10",
@@ -172,16 +172,16 @@
         [
           "12:45",
           129.23,
-          129.23,
-          129.19,
-          129.21,
-          1876
+          129.28,
+          129.15,
+          129.15,
+          3795
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-18T12:47:58.087370-05:00"
+      "outcome_at": "2026-12-18T12:50:27.543054-05:00"
     }
   ]
 }
