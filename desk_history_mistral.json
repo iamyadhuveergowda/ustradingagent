@@ -5983,5 +5983,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261218-130021-BA",
+    "signal_time": "2026-12-18T13:00:21-05:00",
+    "judged_at": "2026-12-18T13:01:31-05:00",
+    "age_min": 1.2,
+    "ticker": "BA",
+    "action": "BUY",
+    "entry": 155.78,
+    "stop": 154.91,
+    "target": 157.97,
+    "qty": 252,
+    "setup_hash": "bf8810c83bdb899b0d5054e596b61756e1497077",
+    "index_name": "SPY",
+    "index_day_pct": 0.910203457243378,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price is approaching the entry at 155.78 with a pullback from higher highs (156.22 at 12:30) and a directional close at 155.79 (12:10). The last 5-minute candle (12:55) closed at 155.79, just above the entry, but the volume spike at 12:35 (7103) suggests exhaustion. The stop at 154.91 (1.49 ATR) is tight, and the target at 157.97 (3.75 ATR) is ambitious given only 180 minutes left in the session. The pullback lacks clear orderliness, and the RSI (57.07) is neutral, not signaling oversold conditions. The vol_ratio (2.4) is directional but not conclusive.",
+      "macro": "SPY's +0.91% day move aligns with the BUY thesis, but the intraday structure is weak for a midday entry. No macro limitations are present.",
+      "risk": "No earnings-related risk detected. However, the trade's feasibility is borderline due to the tight stop and limited time to target. The reward:risk (2.52) is decent, but the lack of a clear pullback structure and proximity to the close reduce conviction."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
