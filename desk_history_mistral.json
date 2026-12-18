@@ -5868,9 +5868,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-17T19:58:59-05:00"
   },
   {
     "signal_id": "20261217-123018-HON",
@@ -5896,9 +5896,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.61,
+    "outcome_at": "2026-12-17T19:58:59-05:00"
   },
   {
     "signal_id": "20261217-125210-UNH",
@@ -5924,8 +5924,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-17T19:58:59-05:00"
   }
 ]
