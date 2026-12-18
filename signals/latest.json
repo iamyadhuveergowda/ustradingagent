@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261218-130721-AMZN",
-  "generated_at": "2026-12-18T13:07:21.452148-05:00",
-  "spy_day_pct": 0.9526193555564699,
+  "signal_id": "20261218-131000-AMZN",
+  "generated_at": "2026-12-18T13:10:00.644525-05:00",
+  "spy_day_pct": 0.9380171610552525,
   "candidates": [
     {
       "ticker": "AMZN",
       "signal": "BUY",
-      "ltp": 265.63,
-      "stop": 264.17,
-      "target": 269.29,
+      "ltp": 265.51,
+      "stop": 264.05,
+      "target": 269.17,
       "qty": 148,
       "indicators": {
         "rsi": 59.36,
         "atr": 0.9748,
         "vol_ratio": 1.3
       },
-      "scout_reason": "SPY +0.95% aligns with BUY",
+      "scout_reason": "SPY +0.94% aligns with BUY",
       "candles_5m": [
         [
           "11:30",
@@ -173,29 +173,29 @@
           "13:05",
           265.86,
           265.86,
-          265.59,
-          265.59,
-          17135
+          265.39,
+          265.6,
+          20715
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 12:40 (vol 25176) showed price opening at 265.38, high 265.38, low 264.72, close 265.23 – volume at the high with price moving down, opposing BUY",
-      "outcome_at": "2026-12-18T13:07:33.639506-05:00"
+      "outcome_reason": "DEBATE: BULL: Entry is above VWAP (+1.2 ATR) in a strongly bullish SPY regime, stop is reasonably placed 1.5 ATR below entry and expected travel (4.15) exceeds the 3.66 target distance. / BEAR: Target",
+      "outcome_at": "2026-12-18T13:10:10.364992-05:00"
     },
     {
       "ticker": "SBUX",
       "signal": "BUY",
-      "ltp": 105.23,
-      "stop": 104.68,
-      "target": 106.61,
+      "ltp": 105.14,
+      "stop": 104.59,
+      "target": 106.52,
       "qty": 374,
       "indicators": {
         "rsi": 54.23,
         "atr": 0.3676,
         "vol_ratio": 1.3
       },
-      "scout_reason": "SPY +0.95% aligns with BUY",
+      "scout_reason": "SPY +0.94% aligns with BUY",
       "candles_5m": [
         [
           "11:30",
@@ -353,29 +353,29 @@
           "13:05",
           105.22,
           105.27,
-          105.22,
-          105.27,
-          366
+          105.12,
+          105.17,
+          3218
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-18T13:07:33.639527-05:00"
+      "outcome_at": "2026-12-18T13:10:10.365013-05:00"
     },
     {
       "ticker": "DIS",
       "signal": "BUY",
-      "ltp": 129.21,
-      "stop": 128.58,
-      "target": 130.76,
-      "qty": 304,
+      "ltp": 129.06,
+      "stop": 128.44,
+      "target": 130.62,
+      "qty": 305,
       "indicators": {
         "rsi": 57.64,
         "atr": 0.4152,
         "vol_ratio": 1.4
       },
-      "scout_reason": "SPY +0.95% aligns with BUY",
+      "scout_reason": "SPY +0.94% aligns with BUY",
       "candles_5m": [
         [
           "11:30",
@@ -533,29 +533,29 @@
           "13:05",
           129.28,
           129.29,
-          129.25,
-          129.25,
-          1393
+          129.07,
+          129.08,
+          2731
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-18T13:07:33.639534-05:00"
+      "outcome_at": "2026-12-18T13:10:10.365021-05:00"
     },
     {
       "ticker": "BLK",
       "signal": "BUY",
-      "ltp": 1114.26,
-      "stop": 1109.21,
-      "target": 1126.89,
+      "ltp": 1113.13,
+      "stop": 1108.08,
+      "target": 1125.76,
       "qty": 35,
       "indicators": {
         "rsi": 51.99,
         "atr": 3.3671,
         "vol_ratio": 1.62
       },
-      "scout_reason": "SPY +0.95% aligns with BUY",
+      "scout_reason": "SPY +0.94% aligns with BUY",
       "candles_5m": [
         [
           "11:30",
@@ -713,15 +713,15 @@
           "13:05",
           1114.21,
           1114.26,
-          1114.21,
-          1114.26,
-          56
+          1113.13,
+          1113.13,
+          290
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-18T13:07:33.639540-05:00"
+      "outcome_at": "2026-12-18T13:10:10.365027-05:00"
     }
   ]
 }
