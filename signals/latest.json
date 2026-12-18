@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261218-125756-BA",
-  "generated_at": "2026-12-18T12:57:56.861249-05:00",
-  "spy_day_pct": 0.8726549570973586,
+  "signal_id": "20261218-130021-BA",
+  "generated_at": "2026-12-18T13:00:21.439782-05:00",
+  "spy_day_pct": 0.910203457243378,
   "candidates": [
     {
       "ticker": "BA",
       "signal": "BUY",
-      "ltp": 155.71,
-      "stop": 154.83,
-      "target": 157.9,
+      "ltp": 155.78,
+      "stop": 154.91,
+      "target": 157.97,
       "qty": 252,
       "indicators": {
         "rsi": 57.07,
         "atr": 0.5834,
         "vol_ratio": 2.4
       },
-      "scout_reason": "SPY +0.87% aligns with BUY",
+      "scout_reason": "SPY +0.91% aligns with BUY",
       "candles_5m": [
         [
           "11:20",
@@ -172,16 +172,16 @@
         [
           "12:55",
           155.68,
-          155.72,
+          155.81,
           155.65,
-          155.71,
-          804
+          155.79,
+          1999
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-18T12:57:58.094072-05:00"
+      "outcome_at": "2026-12-18T13:00:22.482510-05:00"
     }
   ]
 }
