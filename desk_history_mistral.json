@@ -6123,5 +6123,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261218-133347-AAPL",
+    "signal_time": "2026-12-18T13:33:47-05:00",
+    "judged_at": "2026-12-18T13:34:54-05:00",
+    "age_min": 1.1,
+    "ticker": "AAPL",
+    "action": "BUY",
+    "entry": 337.61,
+    "stop": 335.7,
+    "target": 342.36,
+    "qty": 116,
+    "setup_hash": "15152cd8927c9c0fd240195ce164c51cb3fe37e8",
+    "index_name": "SPY",
+    "index_day_pct": 1.0040747076084267,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the entry at **337.61** is shallow and lacks a clear directional close. The last 12 candles show a choppy, sideways structure with no definitive exhaustion or momentum shift. The 13:25 candle closed **337.64** (above entry) but with a low of **337.30**, suggesting indecision. The **vol_ratio (1.34)** is mildly bullish, but the **RSI (60.3)** is neutral, not extreme. The **stop_distance_atr (1.51)** is reasonable, but the **target_distance_atr (3.74)** feels stretched given the remaining **147 minutes** and the lack of a clear impulse. The 13:30 candle closed **337.55**, below the 13:25 high, hinting at potential resistance near **337.69**.",
+      "macro": "SPY is **+1.00%** intraday, aligning with the BUY thesis, but AAPL’s relative structure is weak. No macro overrides are present.",
+      "risk": "No earnings risk today/tomorrow. However, the trade’s **reward:risk (2.49)** is attractive only if AAPL breaks decisively above **337.69** with follow-through. Without that, the setup risks being a trap into the close."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
