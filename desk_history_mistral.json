@@ -5955,5 +5955,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261218-124757-DIS",
+    "signal_time": "2026-12-18T12:47:57-05:00",
+    "judged_at": "2026-12-18T12:49:07-05:00",
+    "age_min": 1.2,
+    "ticker": "DIS",
+    "action": "BUY",
+    "entry": 129.21,
+    "stop": 128.58,
+    "target": 130.77,
+    "qty": 304,
+    "setup_hash": "9e10ad2a122214d49079ee54cda5c2bc5f8647b2",
+    "index_name": "SPY",
+    "index_day_pct": 1.0124188187519954,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price action shows a choppy, sideways pullback into the entry at 129.21, with no clear directional momentum. The last 12 candles exhibit a lack of conviction: the 12:40 candle closed at 129.20 (entry level) but with a high of 129.21 and low of 129.01, indicating indecision. The 12:45 candle closed at 129.21 (entry level) but with a low of 129.19, suggesting a weak close. The RSI (56.49) is neutral, and the volume ratio (1.3) does not confirm a strong directional move. The stop distance (1.51 ATR) is reasonable, but the target (3.74 ATR) feels stretched given the remaining session time (193 minutes) and the lack of a clear trend. The pullback lacks an orderly structure, and the entry is not supported by a clean break or rejection.",
+      "macro": "SPY's +1.01% day move aligns with the BUY thesis, but intraday momentum for DIS is weak. Without a clear macro catalyst or sector leadership, the trade lacks conviction.",
+      "risk": "No earnings risk today or tomorrow. However, the lack of directional clarity and the choppy structure make this a low-probability setup. The target (130.77) is ambitious for the remaining session, especially given the absence of a strong impulse move."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
