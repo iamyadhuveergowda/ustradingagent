@@ -5952,9 +5952,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T19:53:00-05:00"
   },
   {
     "signal_id": "20261218-124757-DIS",
@@ -5980,9 +5980,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.11,
+    "outcome_at": "2026-12-18T19:53:00-05:00"
   },
   {
     "signal_id": "20261218-130021-BA",
@@ -6008,9 +6008,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.64,
+    "outcome_at": "2026-12-18T19:53:00-05:00"
   },
   {
     "signal_id": "20261218-130721-AMZN",
@@ -6036,9 +6036,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T19:53:00-05:00"
   },
   {
     "signal_id": "20261218-130721-AMZN",
@@ -6064,9 +6064,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T19:53:00-05:00"
   },
   {
     "signal_id": "20261218-130721-AMZN",
@@ -6092,9 +6092,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T19:53:00-05:00"
   },
   {
     "signal_id": "20261218-132004-GE",
@@ -6120,9 +6120,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.86,
+    "outcome_at": "2026-12-18T19:53:00-05:00"
   },
   {
     "signal_id": "20261218-133347-AAPL",
@@ -6148,9 +6148,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T19:53:00-05:00"
   },
   {
     "signal_id": "20261218-133614-CSCO",
@@ -6176,8 +6176,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T19:53:00-05:00"
   }
 ]
