@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-18T21:39:48Z",
+  "fetched_at_utc": "2026-12-19T00:53:54Z",
   "source": "Yahoo Finance chart API (unofficial)",
   "indices": [
     {
@@ -9,8 +9,8 @@
       "prev_close": 7196.6,
       "change": 104.73,
       "change_pct": 1.455,
-      "quote_time_utc": "2026-12-18T21:20:01Z",
-      "quote_time_et": "16:20",
+      "quote_time_utc": "2026-12-18T21:40:32Z",
+      "quote_time_et": "16:40",
       "quote_date_et": "2026-12-18",
       "session_open": false,
       "spark": [
@@ -29,8 +29,8 @@
       "prev_close": 48973.79,
       "change": 600.84,
       "change_pct": 1.227,
-      "quote_time_utc": "2026-12-18T21:20:00Z",
-      "quote_time_et": "16:20",
+      "quote_time_utc": "2026-12-18T21:40:41Z",
+      "quote_time_et": "16:40",
       "quote_date_et": "2026-12-18",
       "session_open": false,
       "spark": [
@@ -49,8 +49,8 @@
       "prev_close": 24420.18,
       "change": 468.0,
       "change_pct": 1.916,
-      "quote_time_utc": "2026-12-18T21:39:46Z",
-      "quote_time_et": "16:39",
+      "quote_time_utc": "2026-12-18T22:15:59Z",
+      "quote_time_et": "17:15",
       "quote_date_et": "2026-12-18",
       "session_open": false,
       "spark": [
@@ -69,8 +69,8 @@
       "prev_close": 2667.86,
       "change": 19.31,
       "change_pct": 0.724,
-      "quote_time_utc": "2026-12-18T21:05:44Z",
-      "quote_time_et": "16:05",
+      "quote_time_utc": "2026-12-18T21:32:01Z",
+      "quote_time_et": "16:32",
       "quote_date_et": "2026-12-18",
       "session_open": false,
       "spark": [
