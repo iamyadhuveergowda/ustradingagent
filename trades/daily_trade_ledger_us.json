@@ -1232,5 +1232,62 @@
     },
     "breakeven_price": 283.44,
     "exit_time": "2026-12-18T14:38:58-05:00"
+  },
+  {
+    "trade_id": "20261221123315-GE",
+    "date": "2026-12-21",
+    "ticker": "GE",
+    "action": "BUY",
+    "qty": 113,
+    "remaining_qty": 113,
+    "locked_margin_per_share": 347.84,
+    "partial_booked": false,
+    "entry": 347.84,
+    "sl": 345.84,
+    "initial_sl": 345.84,
+    "tgt": 352.84,
+    "open": 347.39,
+    "high": 347.75,
+    "low": 347.38,
+    "close": 347.75,
+    "time": "12:33:15",
+    "time_iso": "2026-12-21T12:33:15.027784-05:00",
+    "status": "OPEN ⏳",
+    "exit_price": null,
+    "net_pnl": 0.0,
+    "rationale": "BULL: Entry 347.87 is just above VWAP (347.4) with a stop 2 ATR below and recent 5‑minute bars show steady buying pressure; expected travel 6.31 exceeds target distance 5.0, making the 352.87 target reachable. BEAR: Target 352.87 sits 3.04 above the session high (349.83), requiring >2 ATR breakout beyond current high, which may be hard to achieve. VERDICT: APPROVE",
+    "events": [
+      {
+        "time": "2026-12-21T12:33:15-05:00",
+        "type": "ENTRY",
+        "text": "PAPER BUY 113 @ $347.84"
+      }
+    ],
+    "mode": "PAPER",
+    "last_price": 347.84,
+    "atr": 1.3323,
+    "breakeven_set": false,
+    "mfe_r": 0.0,
+    "mae_r": 0.0,
+    "spy_pct": 0.29,
+    "vol_ratio": 2.27,
+    "rvol": 1.05,
+    "rule_version": "us_v2.14.1",
+    "vol_mode": "ratio",
+    "entry_brokerage_remaining": 0.0,
+    "charges": {},
+    "pnl_by_date": {},
+    "orders": {
+      "entry": {
+        "id": "e08f716d-144e-41bd-8b19-5986f610e574",
+        "status": "OrderStatus.PENDING_NEW",
+        "submitted_at": "2026-12-21 17:32:54.443545+00:00"
+      },
+      "stop": {
+        "id": "eb857bf7-6da1-4a5f-b9bb-5ecd71f824ba",
+        "status": "OrderStatus.PENDING_NEW"
+      }
+    },
+    "breakeven_price": 347.9
   }
 ]
