@@ -6263,5 +6263,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-124156-PFE",
+    "signal_time": "2026-12-21T12:41:56-05:00",
+    "judged_at": "2026-12-21T12:43:11-05:00",
+    "age_min": 1.3,
+    "ticker": "PFE",
+    "action": "BUY",
+    "entry": 25.96,
+    "stop": 25.82,
+    "target": 26.31,
+    "qty": 1517,
+    "setup_hash": "7f696f2a5e3e4a33edcd4b34b5457cbd2b1a37bb",
+    "index_name": "SPY",
+    "index_day_pct": 0.5004743506895409,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price is in a tight range (25.91-25.99) with no clear directional exhaustion or pullback structure. The last 12 candles show a choppy, sideways consolidation with no definitive breakout or breakdown. The entry at 25.96 is near the highs of the session, suggesting exhaustion rather than a fresh buying opportunity. Volume ratio (2.16) is slightly elevated but not conclusive for momentum. The RSI (56.21) is neutral, not signaling overbought or oversold conditions.",
+      "macro": "SPY's +0.50% day move aligns with the BUY action, but PFE lacks a clear regime-driven catalyst. Without additional context (e.g., sector leadership, news, or macro drivers), the trade relies solely on technical structure, which is weak here.",
+      "risk": "No earnings or results risk identified. However, the **feasibility** of the target (26.31) is **TIGHT** given the remaining session time (199 minutes). The target_distance_atr (3.7) is aggressive for the time left, and the reward:risk (2.5) assumes a quick move that may not materialize in a consolidating stock. Stop distance (1.48 ATR) is reasonable but offers little room for error in a choppy market."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
