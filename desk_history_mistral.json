@@ -6207,5 +6207,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-120829-BA",
+    "signal_time": "2026-12-21T12:08:29-05:00",
+    "judged_at": "2026-12-21T12:11:18-05:00",
+    "age_min": 2.8,
+    "ticker": "BA",
+    "action": "BUY",
+    "entry": 160.32,
+    "stop": 159.41,
+    "target": 162.59,
+    "qty": 245,
+    "setup_hash": "b36e4649f03cc41c7f10f387b518ae118b46fa24",
+    "index_name": "SPY",
+    "index_day_pct": 0.2557368934842108,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The 12:00 candle shows a chaotic spike (159.01-160.60) with a close at 160.08, followed by a 12:05 candle that closes at the entry price (160.32) but with a low at 160.12—suggesting exhaustion rather than a clean pullback. The 12:00 candle's volume spike (21802 vs. ~2-4k in prior candles) indicates forced liquidity, not a structured retracement. The RSI (63.09) is neutral, but the lack of a clear pullback structure (e.g., orderly decline with directional close) weakens the case. Geometry is favorable (reward:risk 2.49, target_distance_atr 3.76), but the entry timing (12:08) is late for a midday trade, and the chaotic candle limits conviction.",
+      "macro": "SPY's +0.26% day move aligns with the BUY thesis, but intraday momentum is unclear without VWAP or news context. The trade direction is regime-friendly, but the lack of a clean pullback structure outweighs this.",
+      "risk": "No earnings risk, but the chaotic 12:00 candle raises the risk of a false breakout or a sharp reversal. The stop (159.41) is 1.51 ATR away, which is reasonable, but the entry's proximity to the spike's high (160.60) increases the risk of a whipsaw."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
