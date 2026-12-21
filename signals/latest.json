@@ -1,30 +1,22 @@
 {
-  "signal_id": "20261221-115117-TMO",
-  "generated_at": "2026-12-21T11:51:17.775902-05:00",
-  "spy_day_pct": 0.2887352023208842,
+  "signal_id": "20261221-115351-TMO",
+  "generated_at": "2026-12-21T11:53:51.075306-05:00",
+  "spy_day_pct": 0.26811125929796725,
   "candidates": [
     {
       "ticker": "TMO",
       "signal": "BUY",
-      "ltp": 725.01,
-      "stop": 720.81,
-      "target": 735.51,
+      "ltp": 725.07,
+      "stop": 720.87,
+      "target": 735.57,
       "qty": 54,
       "indicators": {
         "rsi": 63.51,
         "atr": 2.8013,
         "vol_ratio": 1.46
       },
-      "scout_reason": "SPY +0.29% aligns with BUY",
+      "scout_reason": "SPY +0.27% aligns with BUY",
       "candles_5m": [
-        [
-          "10:10",
-          713.03,
-          715.7,
-          713.03,
-          715.7,
-          1132
-        ],
         [
           "10:15",
           715.78,
@@ -176,12 +168,20 @@
           723.38,
           725.01,
           1226
+        ],
+        [
+          "11:50",
+          724.99,
+          725.07,
+          724.99,
+          725.07,
+          221
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "CHASE: entry 725.01 > vwap+1.5*ATR (724.05) with no base or retest visible in recent 5‑min candles",
-      "outcome_at": "2026-12-21T11:51:21.312775-05:00"
+      "outcome_reason": "CHASE: entry 725.07 is above VWAP+1.5*ATR (724.09) with no base or retest visible in recent 5‑min candles",
+      "outcome_at": "2026-12-21T11:53:54.844654-05:00"
     }
   ]
 }
