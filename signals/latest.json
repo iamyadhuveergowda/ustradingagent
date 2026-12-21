@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261221-124156-PFE",
-  "generated_at": "2026-12-21T12:41:56.056092-05:00",
-  "spy_day_pct": 0.5004743506895409,
+  "signal_id": "20261221-124432-PFE",
+  "generated_at": "2026-12-21T12:44:32.262823-05:00",
+  "spy_day_pct": 0.4908498439455047,
   "candidates": [
     {
       "ticker": "PFE",
       "signal": "BUY",
-      "ltp": 25.96,
-      "stop": 25.82,
-      "target": 26.31,
-      "qty": 1517,
+      "ltp": 25.95,
+      "stop": 25.8,
+      "target": 26.3,
+      "qty": 1518,
       "indicators": {
         "rsi": 56.21,
         "atr": 0.0945,
         "vol_ratio": 2.16
       },
-      "scout_reason": "SPY +0.50% aligns with BUY",
+      "scout_reason": "SPY +0.49% aligns with BUY",
       "candles_5m": [
         [
           "11:05",
@@ -174,14 +174,14 @@
           25.95,
           25.96,
           25.95,
-          25.96,
-          626
+          25.95,
+          14863
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume in last 6 candles at 12:05 (vol 18895) was a down bar (open 25.95, close 25.94) opposing BUY direction",
-      "outcome_at": "2026-12-21T12:42:00.578417-05:00"
+      "outcome_reason": "scout: invalid R:R",
+      "outcome_at": "2026-12-21T12:44:33.107397-05:00"
     }
   ]
 }
