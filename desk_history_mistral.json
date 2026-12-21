@@ -6179,5 +6179,33 @@
     "outcome": "STOP",
     "outcome_r": -1.0,
     "outcome_at": "2026-12-18T19:53:00-05:00"
+  },
+  {
+    "signal_id": "20261221-115117-TMO",
+    "signal_time": "2026-12-21T11:51:17-05:00",
+    "judged_at": "2026-12-21T11:52:29-05:00",
+    "age_min": 1.2,
+    "ticker": "TMO",
+    "action": "BUY",
+    "entry": 725.01,
+    "stop": 720.81,
+    "target": 735.51,
+    "qty": 54,
+    "setup_hash": "08faf1b6ab15ebd87ea7fb9d851a435007f928ca",
+    "index_name": "SPY",
+    "index_day_pct": 0.2887352023208842,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The 11:51 ET signal entry at 725.01 occurs after a sharp pullback from the 11:40 candle's low of 723.38 to the 11:45 close of 725.01, which is a 2.03 ATR (725.01 - 723.38 = 1.63, 1.63/2.8013 ≈ 0.58 ATR) recovery. The 11:40 candle shows a violent rejection at 723.38 (low) after a 1.77 ATR (725.59 - 723.38 = 2.21, 2.21/2.8013 ≈ 0.79 ATR) drop from the 11:35 high of 726.15. This suggests exhaustion rather than a healthy pullback. The 11:45 candle closes at the entry price (725.01) with a directional close but lacks follow-through volume (vol_ratio 1.46 is modest). The target of 735.51 is 3.75 ATR away, which is aggressive for 249 minutes left (4.15 hours) given the lack of momentum and potential exhaustion. The RSI (63.51) is neutral, not extreme, but the structure is weak for a BUY.",
+      "macro": "SPY's +0.29% day move aligns with the BUY thesis, but the intraday structure of TMO is not supportive. The trade direction is regime-aligned, but the technical setup is poor.",
+      "risk": "No earnings risk today or tomorrow. However, the trade's feasibility is TIGHT due to the 3.75 ATR target in 249 minutes, which is ambitious without stronger momentum or a clearer pullback."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
