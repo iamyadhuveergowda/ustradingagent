@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-21T21:24:46Z",
+  "fetched_at_utc": "2026-12-22T02:47:37Z",
   "source": "Yahoo Finance chart API (unofficial)",
   "indices": [
     {
@@ -9,8 +9,8 @@
       "prev_close": 7301.33,
       "change": 47.83,
       "change_pct": 0.655,
-      "quote_time_utc": "2026-12-21T21:20:01Z",
-      "quote_time_et": "16:20",
+      "quote_time_utc": "2026-12-21T21:43:54Z",
+      "quote_time_et": "16:43",
       "quote_date_et": "2026-12-21",
       "session_open": false,
       "spark": [
@@ -29,8 +29,8 @@
       "prev_close": 49574.63,
       "change": 225.2,
       "change_pct": 0.454,
-      "quote_time_utc": "2026-12-21T21:20:01Z",
-      "quote_time_et": "16:20",
+      "quote_time_utc": "2026-12-21T21:43:59Z",
+      "quote_time_et": "16:43",
       "quote_date_et": "2026-12-21",
       "session_open": false,
       "spark": [
@@ -49,8 +49,8 @@
       "prev_close": 24888.18,
       "change": 129.1,
       "change_pct": 0.519,
-      "quote_time_utc": "2026-12-21T21:24:41Z",
-      "quote_time_et": "16:24",
+      "quote_time_utc": "2026-12-21T22:15:59Z",
+      "quote_time_et": "17:15",
       "quote_date_et": "2026-12-21",
       "session_open": false,
       "spark": [
@@ -69,8 +69,8 @@
       "prev_close": 2687.17,
       "change": 8.49,
       "change_pct": 0.316,
-      "quote_time_utc": "2026-12-21T21:03:30Z",
-      "quote_time_et": "16:03",
+      "quote_time_utc": "2026-12-21T21:32:00Z",
+      "quote_time_et": "16:32",
       "quote_date_et": "2026-12-21",
       "session_open": false,
       "spark": [
@@ -85,12 +85,12 @@
     {
       "name": "CBOE VIX",
       "symbol": "^VIX",
-      "price": 16.97,
+      "price": 17.0,
       "prev_close": 17.39,
-      "change": -0.42,
-      "change_pct": -2.415,
-      "quote_time_utc": "2026-12-21T21:09:31Z",
-      "quote_time_et": "16:09",
+      "change": -0.39,
+      "change_pct": -2.243,
+      "quote_time_utc": "2026-12-21T21:15:01Z",
+      "quote_time_et": "16:15",
       "quote_date_et": "2026-12-21",
       "session_open": false,
       "spark": [
@@ -98,7 +98,7 @@
         23.77,
         20.38,
         17.39,
-        16.97
+        17.0
       ],
       "stale": false
     }
