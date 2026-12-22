@@ -6204,9 +6204,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-21T21:51:35-05:00"
   },
   {
     "signal_id": "20261221-120829-BA",
@@ -6232,9 +6232,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.85,
+    "outcome_at": "2026-12-21T21:51:35-05:00"
   },
   {
     "signal_id": "20261221-123248-GE",
@@ -6260,9 +6260,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.24,
+    "outcome_at": "2026-12-21T21:51:35-05:00"
   },
   {
     "signal_id": "20261221-124156-PFE",
@@ -6288,8 +6288,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.93,
+    "outcome_at": "2026-12-21T21:51:35-05:00"
   }
 ]
