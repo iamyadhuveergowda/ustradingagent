@@ -53,5 +53,7 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-18,US,MU,MU,859.81,772.02,1079.29,877.0,6,above 50d MA; 20d return +21.9%; RSI 60 strong; volume 1.2x avg; near 20d high,58.53,60.3,0.2191,0.0681,LOSS,2026-12-18,-1.0
 2026-12-21,US,AMZN,AMZN,264.38,253.35,291.96,267.0,7,above 50d MA; 20d return +2.7%; RSI 57 strong; volume 1.2x avg; near 20d high; ATR 2.8% alive,7.36,57.1,0.0272,0.0278,PENDING,,
 2026-12-21,US,TMO,TMO,712.39,682.26,787.71,721.96,7,above 50d MA; 20d return +3.4%; RSI 57 strong; volume 1.2x avg; near 20d high; ATR 2.8% alive,20.09,57.3,0.0343,0.0282,PENDING,,
-2026-12-22,US,GE,GE,349.22,334.89,385.05,349.88,6,above 50d MA; 20d return +12.8%; RSI 59 strong; near 20d high; ATR 2.7% alive,9.56,59.3,0.1279,0.0274,PENDING,,
 2026-12-22,US,AMZN,AMZN,269.62,259.23,295.59,270.2,6,above 50d MA; 20d return +9.2%; RSI 61 strong; near 20d high; ATR 2.6% alive,6.92,60.7,0.0924,0.0257,PENDING,,
+2026-12-22,US,GE,GE,349.22,334.89,385.05,349.88,6,above 50d MA; 20d return +12.8%; RSI 59 strong; near 20d high; ATR 2.7% alive,9.56,59.3,0.1279,0.0274,PENDING,,
+2026-12-23,US,GE,GE,349.22,334.89,385.05,349.88,6,above 50d MA; 20d return +12.8%; RSI 59 strong; near 20d high; ATR 2.7% alive,9.56,59.3,0.1279,0.0274,PENDING,,
+2026-12-23,US,AMZN,AMZN,269.62,259.23,295.59,270.2,6,above 50d MA; 20d return +9.2%; RSI 61 strong; near 20d high; ATR 2.6% alive,6.92,60.7,0.0924,0.0257,PENDING,,
