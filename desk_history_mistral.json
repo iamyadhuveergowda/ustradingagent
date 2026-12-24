@@ -6347,5 +6347,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261224-125917-META",
+    "signal_time": "2026-12-24T12:59:17-05:00",
+    "judged_at": "2026-12-24T13:00:28-05:00",
+    "age_min": 1.2,
+    "ticker": "META",
+    "action": "BUY",
+    "entry": 736.91,
+    "stop": 733.77,
+    "target": 744.75,
+    "qty": 53,
+    "setup_hash": "f34a1d304e90741cb7db954aaa0974aac7fc0c02",
+    "index_name": "SPY",
+    "index_day_pct": 0.6766692081472644,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the entry at **736.91** lacks clear directional conviction. The last 12 candles show a choppy, sideways structure with no decisive break or rejection of higher timeframe resistance. The 12:55 candle closed **736.82**, just below the entry, with a high of **737.41** (a failed push higher) and a low of **736.45** (no clear exhaustion). Volume surged on the 12:50-12:55 candles (**8669 → 11439**), but this appears to be a late-session scramble rather than a structured pullback. The **vol_ratio (4.29)** is elevated but not conclusive—directional evidence is weak. Stop distance (**1.5 ATR**) is reasonable, but the target (**744.75, 3.75 ATR away**) feels ambitious given the remaining **181 minutes (3.02 hours)** and the lack of a clear impulse. The **RSI (52.08)** is neutral, not suggesting overbought/oversold exhaustion.",
+      "macro": "SPY’s **+0.68%** day move aligns with the BUY thesis, but META’s structure does not reflect broader market strength. The stock is trading in a tight range (**735.25–737.62**) with no clear trend continuation or reversal signal.",
+      "risk": "No earnings or macro risks identified. However, the **late-session timing (12:59 ET)** and lack of structural clarity make this a high-risk entry. A GO would require a break above **737.41** (12:55 high) with follow-through volume, or a retest of **736.45** as support with a bullish close. As written, the setup is speculative."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
