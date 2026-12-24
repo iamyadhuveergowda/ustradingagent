@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261224-113711-CSCO",
-  "generated_at": "2026-12-24T11:37:11.357115-05:00",
-  "spy_day_pct": 0.764486439385689,
+  "signal_id": "20261224-113941-CSCO",
+  "generated_at": "2026-12-24T11:39:41.363687-05:00",
+  "spy_day_pct": 0.6930072976799956,
   "candidates": [
     {
       "ticker": "CSCO",
       "signal": "BUY",
-      "ltp": 133.15,
-      "stop": 132.42,
-      "target": 134.98,
-      "qty": 295,
+      "ltp": 133.21,
+      "stop": 132.47,
+      "target": 135.03,
+      "qty": 294,
       "indicators": {
         "rsi": 56.66,
         "atr": 0.4876,
         "vol_ratio": 1.73
       },
-      "scout_reason": "SPY +0.76% aligns with BUY",
+      "scout_reason": "SPY +0.69% aligns with BUY",
       "candles_5m": [
         [
           "10:00",
@@ -172,16 +172,16 @@
         [
           "11:35",
           133.19,
-          133.19,
-          133.15,
-          133.16,
-          1083
+          133.21,
+          133.11,
+          133.21,
+          5728
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_sector_dedup",
-      "outcome_reason": "sector TECH already taken",
-      "outcome_at": "2026-12-24T11:37:16.974591-05:00"
+      "outcome": "dropped_other",
+      "outcome_reason": "LUNCH_CHOP: signal time ~11:40 ET falls in lunch window (11:30‑14:00) and recent 5‑min candles (11:30‑11:35) show flat range 0.16, which is <1.5*ATR (0.73), indicating no directional conviction.",
+      "outcome_at": "2026-12-24T11:39:45.526722-05:00"
     }
   ]
 }
