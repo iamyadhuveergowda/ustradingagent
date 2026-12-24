@@ -1308,7 +1308,7 @@
     "ticker": "TXN",
     "action": "BUY",
     "qty": 132,
-    "remaining_qty": 132,
+    "remaining_qty": 0,
     "locked_margin_per_share": 296.4218,
     "partial_booked": false,
     "entry": 296.421818,
@@ -1321,19 +1321,24 @@
     "close": 295.18,
     "time": "11:18:08",
     "time_iso": "2026-12-24T11:18:08.689584-05:00",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 294.76,
+    "net_pnl": -225.82,
     "rationale": "BULL: entry near VWAP with early upside, stop tight below entry and target distance 3.91 pts fits expected travel 3.96 pts (≈3.8 ATR). BEAR: target sits 2.0 pts above the session high requiring >2 ATR move and price has pulled back to 296.11 losing momentum. VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-24T11:18:08-05:00",
         "type": "ENTRY",
         "text": "PAPER BUY 132 @ $296.42"
+      },
+      {
+        "time": "2026-12-24T11:40:34-05:00",
+        "type": "EXIT",
+        "text": "Broker stop filled (reconciled): 132 @ $294.76, net $-225.82"
       }
     ],
     "mode": "PAPER",
-    "last_price": 295.18,
+    "last_price": 294.76,
     "atr": 1.0433,
     "breakeven_set": false,
     "mfe_r": 0.024,
@@ -1344,8 +1349,14 @@
     "rule_version": "us_v2.14.1",
     "vol_mode": "ratio",
     "entry_brokerage_remaining": 0.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "charges": {
+      "brokerage": 0.0,
+      "sec_fee": 6.4588,
+      "total": 6.4588
+    },
+    "pnl_by_date": {
+      "2026-12-24": -225.82
+    },
     "orders": {
       "entry": {
         "id": "150882f6-4706-4fe9-b106-c06d43ddbaf1",
@@ -1357,6 +1368,7 @@
         "status": "OrderStatus.PENDING_NEW"
       }
     },
-    "breakeven_price": 296.47
+    "breakeven_price": 296.47,
+    "exit_time": "2026-12-24T11:40:34-05:00"
   }
 ]
