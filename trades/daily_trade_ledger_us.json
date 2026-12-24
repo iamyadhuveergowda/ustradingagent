@@ -1301,5 +1301,62 @@
     },
     "breakeven_price": 347.9,
     "exit_time": "2026-12-21T14:06:06-05:00"
+  },
+  {
+    "trade_id": "20261224111808-TXN",
+    "date": "2026-12-24",
+    "ticker": "TXN",
+    "action": "BUY",
+    "qty": 132,
+    "remaining_qty": 132,
+    "locked_margin_per_share": 296.4218,
+    "partial_booked": false,
+    "entry": 296.421818,
+    "sl": 294.86,
+    "initial_sl": 294.86,
+    "tgt": 300.33,
+    "open": 296.25,
+    "high": 296.71,
+    "low": 296.25,
+    "close": 296.62,
+    "time": "11:18:08",
+    "time_iso": "2026-12-24T11:18:08.689584-05:00",
+    "status": "OPEN ⏳",
+    "exit_price": null,
+    "net_pnl": 0.0,
+    "rationale": "BULL: entry near VWAP with early upside, stop tight below entry and target distance 3.91 pts fits expected travel 3.96 pts (≈3.8 ATR). BEAR: target sits 2.0 pts above the session high requiring >2 ATR move and price has pulled back to 296.11 losing momentum. VERDICT: APPROVE",
+    "events": [
+      {
+        "time": "2026-12-24T11:18:08-05:00",
+        "type": "ENTRY",
+        "text": "PAPER BUY 132 @ $296.42"
+      }
+    ],
+    "mode": "PAPER",
+    "last_price": 296.421818,
+    "atr": 1.0433,
+    "breakeven_set": false,
+    "mfe_r": 0.0,
+    "mae_r": 0.0,
+    "spy_pct": 0.76,
+    "vol_ratio": 1.32,
+    "rvol": 0.32,
+    "rule_version": "us_v2.14.1",
+    "vol_mode": "ratio",
+    "entry_brokerage_remaining": 0.0,
+    "charges": {},
+    "pnl_by_date": {},
+    "orders": {
+      "entry": {
+        "id": "150882f6-4706-4fe9-b106-c06d43ddbaf1",
+        "status": "OrderStatus.PENDING_NEW",
+        "submitted_at": "2026-12-24 16:17:48.784763+00:00"
+      },
+      "stop": {
+        "id": "da39ffa7-adc2-4fd1-a81f-9e051d402e66",
+        "status": "OrderStatus.PENDING_NEW"
+      }
+    },
+    "breakeven_price": 296.47
   }
 ]
