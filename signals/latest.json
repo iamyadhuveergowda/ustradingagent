@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261224-125800-META",
-  "generated_at": "2026-12-24T12:58:00.557941-05:00",
-  "spy_day_pct": 0.6508005663871,
+  "signal_id": "20261224-125917-META",
+  "generated_at": "2026-12-24T12:59:17.781256-05:00",
+  "spy_day_pct": 0.6766692081472644,
   "candidates": [
     {
       "ticker": "META",
       "signal": "BUY",
-      "ltp": 737.03,
-      "stop": 733.89,
-      "target": 744.87,
+      "ltp": 736.91,
+      "stop": 733.77,
+      "target": 744.75,
       "qty": 53,
       "indicators": {
         "rsi": 52.08,
         "atr": 2.0908,
         "vol_ratio": 4.29
       },
-      "scout_reason": "SPY +0.65% aligns with BUY",
+      "scout_reason": "SPY +0.68% aligns with BUY",
       "candles_5m": [
         [
           "11:20",
@@ -172,16 +172,16 @@
         [
           "12:55",
           737.35,
-          737.35,
+          737.41,
           736.45,
-          737.05,
-          3517
+          736.82,
+          11439
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "INTO_WALL: target 0.36 above session high (744.51) within 0.5*ATR (1.045)",
-      "outcome_at": "2026-12-24T12:58:06.370836-05:00"
+      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles (12:55) volume 11439 with down close (open 737.35, close 736.82) against BUY direction",
+      "outcome_at": "2026-12-24T12:59:21.010229-05:00"
     }
   ]
 }
