@@ -1318,7 +1318,7 @@
     "open": 296.25,
     "high": 296.71,
     "low": 296.25,
-    "close": 296.06,
+    "close": 296.04,
     "time": "11:18:08",
     "time_iso": "2026-12-24T11:18:08.689584-05:00",
     "status": "OPEN ⏳",
@@ -1333,7 +1333,7 @@
       }
     ],
     "mode": "PAPER",
-    "last_price": 296.06,
+    "last_price": 296.04,
     "atr": 1.0433,
     "breakeven_set": false,
     "mfe_r": 0.024,
