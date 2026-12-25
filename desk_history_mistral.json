@@ -6316,9 +6316,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.24,
+    "outcome_at": "2026-12-24T20:47:20-05:00"
   },
   {
     "signal_id": "20261224-122059-UNH",
@@ -6344,9 +6344,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-24T20:47:20-05:00"
   },
   {
     "signal_id": "20261224-125917-META",
@@ -6372,8 +6372,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.45,
+    "outcome_at": "2026-12-24T20:47:20-05:00"
   }
 ]
