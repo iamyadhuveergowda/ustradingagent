@@ -1,30 +1,22 @@
 {
-  "signal_id": "20261228-123100-TSLA",
-  "generated_at": "2026-12-28T12:31:00.238878-05:00",
-  "spy_day_pct": -0.36617662955356667,
+  "signal_id": "20261228-123353-TSLA",
+  "generated_at": "2026-12-28T12:33:53.529023-05:00",
+  "spy_day_pct": -0.3864447086801445,
   "candidates": [
     {
       "ticker": "TSLA",
       "signal": "SELL",
-      "ltp": 381.99,
+      "ltp": 382.12,
       "stop": 384.53,
-      "target": 375.64,
+      "target": 376.09,
       "qty": 102,
       "indicators": {
         "rsi": 40.09,
-        "atr": 1.6926,
+        "atr": 1.6073,
         "vol_ratio": 1.73
       },
-      "scout_reason": "SPY -0.37% aligns with SELL",
+      "scout_reason": "SPY -0.39% aligns with SELL",
       "candles_5m": [
-        [
-          "10:50",
-          382.52,
-          382.84,
-          382.13,
-          382.68,
-          2450
-        ],
         [
           "10:55",
           382.44,
@@ -176,12 +168,20 @@
           382.08,
           382.11,
           6221
+        ],
+        [
+          "12:30",
+          382.15,
+          382.27,
+          381.96,
+          382.12,
+          1384
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "INTO_WALL: entry 381.99 is 0.57 above recent swing low 381.42, which is within 0.5*ATR (0.8463)",
-      "outcome_at": "2026-12-28T12:31:04.523943-05:00"
+      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 12:20 (vol 6806) closed near its high (close 382.43, high 382.44), opposing SELL direction.",
+      "outcome_at": "2026-12-28T12:33:56.887227-05:00"
     }
   ]
 }
