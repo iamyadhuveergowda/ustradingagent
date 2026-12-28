@@ -6375,5 +6375,33 @@
     "outcome": "CLOSE",
     "outcome_r": -0.45,
     "outcome_at": "2026-12-24T20:47:20-05:00"
+  },
+  {
+    "signal_id": "20261228-123100-TSLA",
+    "signal_time": "2026-12-28T12:31:00-05:00",
+    "judged_at": "2026-12-28T12:32:15-05:00",
+    "age_min": 1.3,
+    "ticker": "TSLA",
+    "action": "SELL",
+    "entry": 381.99,
+    "stop": 384.53,
+    "target": 375.64,
+    "qty": 102,
+    "setup_hash": "5ebdbf0030a6bfba0886ddf716bc820014982da9",
+    "index_name": "SPY",
+    "index_day_pct": -0.36617662955356667,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the SELL entry at 381.99 lacks a clear directional close or orderly structure. The last 12 candles show choppy, low-volume action with no definitive exhaustion or momentum shift. The 12:25 candle closed at 382.11, above the entry, and the 12:20 candle's high (382.44) suggests resistance near the stop (384.53). The RSI (40.09) is neutral, not extreme, and does not signal overbought/oversold exhaustion. The vol_ratio (1.73) is slightly elevated but not conclusive for a reversal. The target (375.64) is 3.75 ATR away, which is aggressive for the remaining 209 minutes (4.15 hours) given the lack of a clear catalyst or momentum.",
+      "macro": "The SPY day move (-0.37%) aligns with the SELL thesis, but without a news feed or VWAP, we cannot confirm if this is a broad market-driven move or a sector-specific reaction. TSLA's structure does not reflect the broader market's directional bias strongly enough to justify a trade.",
+      "risk": "No earnings risk today or tomorrow for TSLA. However, the lack of a clear entry trigger (e.g., a break below 381.86, the 11:45 low) or a stronger momentum signal (e.g., a close below 382.00 with volume) makes this a high-risk setup. The stop (384.53) is 1.5 ATR away, which is tight given the current range and lack of conviction in the structure."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
