@@ -6403,5 +6403,33 @@
     "outcome": "STOP",
     "outcome_r": -1.0,
     "outcome_at": "2026-12-28T22:58:56-05:00"
+  },
+  {
+    "signal_id": "20261229-123232-INTU",
+    "signal_time": "2026-12-29T12:32:32-05:00",
+    "judged_at": "2026-12-29T12:32:54-05:00",
+    "age_min": 0.4,
+    "ticker": "INTU",
+    "action": "SELL",
+    "entry": 275.45,
+    "stop": 276.92,
+    "target": 271.78,
+    "qty": 142,
+    "setup_hash": "e80d8b155bb8edb6d3c77d5e175ac5d539464819",
+    "index_name": "SPY",
+    "index_day_pct": -0.37637247336284374,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price is approaching the entry at 275.45 with a choppy, erratic structure. The 12:25 candle shows a sharp drop to 275.00 (low) followed by a recovery to 275.48 (close), suggesting exhaustion rather than a clean pullback. The RSI (39.15) is neutral, and the volume spike at 12:25 (2827) indicates distribution pressure. The stop at 276.92 is 1.5 ATR away, but the target (271.78) is 3.75 ATR away, which is aggressive for the remaining session (208 minutes). The pullback lacks orderliness, and the directional close is weak.",
+      "macro": "SPY's -0.38% day move aligns with the SELL thesis, but the intraday structure is not supportive of a short entry here.",
+      "risk": "No earnings risk today or tomorrow. However, the trade's feasibility is TIGHT due to the target distance (3.75 ATR) and time left (208 minutes). The reward:risk (2.5) is decent, but the lack of a clean pullback structure undermines conviction."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
