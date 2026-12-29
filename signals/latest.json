@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261229-130709-ORCL",
-  "generated_at": "2026-12-29T13:07:09.167464-05:00",
-  "spy_day_pct": -0.38314176245211284,
+  "signal_id": "20261229-130937-ORCL",
+  "generated_at": "2026-12-29T13:09:37.326265-05:00",
+  "spy_day_pct": -0.345233743552246,
   "candidates": [
     {
       "ticker": "ORCL",
       "signal": "SELL",
-      "ltp": 115.83,
-      "stop": 116.44,
-      "target": 114.31,
+      "ltp": 115.92,
+      "stop": 116.53,
+      "target": 114.41,
       "qty": 338,
       "indicators": {
         "rsi": 43.45,
         "atr": 0.4047,
         "vol_ratio": 1.27
       },
-      "scout_reason": "SPY -0.38% aligns with SELL",
+      "scout_reason": "SPY -0.35% aligns with SELL",
       "candles_5m": [
         [
           "11:30",
@@ -172,16 +172,16 @@
         [
           "13:05",
           115.87,
-          115.87,
-          115.83,
-          115.83,
-          222
+          115.92,
+          115.82,
+          115.92,
+          570
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-29T13:07:10.094351-05:00"
+      "outcome_at": "2026-12-29T13:09:38.214155-05:00"
     }
   ]
 }
