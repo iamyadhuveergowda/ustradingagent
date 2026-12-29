@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261229-133147-INTU",
-  "generated_at": "2026-12-29T13:31:47.547732-05:00",
-  "spy_day_pct": -0.4589578002518157,
+  "signal_id": "20261229-133421-INTU",
+  "generated_at": "2026-12-29T13:34:21.256777-05:00",
+  "spy_day_pct": -0.47520409406604,
   "candidates": [
     {
       "ticker": "INTU",
       "signal": "SELL",
       "ltp": 275.39,
       "stop": 276.66,
-      "target": 272.23,
+      "target": 272.22,
       "qty": 142,
       "indicators": {
         "rsi": 42.38,
         "atr": 0.8453,
         "vol_ratio": 1.58
       },
-      "scout_reason": "SPY -0.46% aligns with SELL",
+      "scout_reason": "SPY -0.48% aligns with SELL",
       "candles_5m": [
         [
           "11:50",
@@ -172,16 +172,16 @@
         [
           "13:30",
           275.39,
+          275.73,
+          275.2,
           275.39,
-          275.39,
-          275.39,
-          296
+          917
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 13:25 with volume 1505 at low 275.54, opposite to SELL direction",
-      "outcome_at": "2026-12-29T13:31:51.244501-05:00"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-29T13:34:22.587182-05:00"
     }
   ]
 }
