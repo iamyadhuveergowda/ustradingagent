@@ -6543,5 +6543,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-123354-CRM",
+    "signal_time": "2026-12-30T12:33:54-05:00",
+    "judged_at": "2026-12-30T12:35:02-05:00",
+    "age_min": 1.1,
+    "ticker": "CRM",
+    "action": "SELL",
+    "entry": 154.72,
+    "stop": 155.71,
+    "target": 152.26,
+    "qty": 253,
+    "setup_hash": "74250ec45a879453bd6ee3c16eb42184610d7bca",
+    "index_name": "SPY",
+    "index_day_pct": -0.6343298787030973,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the SELL entry at **154.72** is shallow and lacks conviction: the last 5-minute candle (12:30) closed at the high (**154.72**), with minimal volume (**653**) and no clear exhaustion. The RSI (**40.96**) is neutral, not oversold, and the structure shows a tight range (**154.63-154.78**) with no meaningful rejection. The stop (**155.71**) is **1.51 ATR** away, but the target (**152.26**) is **3.75 ATR**—a **2.48:1 reward:risk**—which is mathematically appealing but geometrically weak given the lack of a defined pullback or exhaustion. The last 12 candles show a **sideways grind** with no clear directional momentum, and the **vol_ratio (2.18)** is not extreme enough to suggest exhaustion. The **feasibility is TIGHT** (207 minutes left), and the trade direction aligns with SPY’s day move, but the structure is insufficient for a high-conviction SELL.",
+      "macro": "No macro context provided; judging purely on structure.",
+      "risk": "No earnings risk today/tomorrow for CRM. However, the trade’s validity hinges on CRM breaking **154.72** with conviction—currently, the lack of a clear breakdown makes this a low-probability setup. A valid entry would require a **break below 154.63** with volume and a close below **154.55** to confirm exhaustion."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
