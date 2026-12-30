@@ -6487,5 +6487,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-121723-QCOM",
+    "signal_time": "2026-12-30T12:17:23-05:00",
+    "judged_at": "2026-12-30T12:18:35-05:00",
+    "age_min": 1.2,
+    "ticker": "QCOM",
+    "action": "SELL",
+    "entry": 160.84,
+    "stop": 161.65,
+    "target": 158.82,
+    "qty": 243,
+    "setup_hash": "a635cf64fea5e549ccb734e2b9576b06ea7f6d66",
+    "index_name": "SPY",
+    "index_day_pct": -0.5840724793197686,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback to the entry at **160.84** is not orderly: the last two candles (12:05 and 12:10) show a choppy, indecisive structure with no clear directional close. The 12:10 candle closed at **160.57**, below the entry, but the 12:15 candle reversed sharply higher to **160.84**, suggesting exhaustion rather than a clean pullback. The **vol_ratio (1.44)** is elevated but not conclusive. The stop at **161.65** (1.5 ATR) is wide, and the target at **158.82** (3.75 ATR) is aggressive for the remaining **223 minutes** (~3.7 ATRs of time). The **RSI (35.09)** is neutral, not extreme, but the lack of a clean structure weakens the case.",
+      "macro": "The **SPY day move (-0.58%)** aligns with the SELL thesis, but the intraday structure is too weak to justify a trade. No macro risks are present (results_risk is empty).",
+      "risk": "No earnings or macro risks detected (results_risk: empty). However, the trade lacks a high-probability setup due to poor candle geometry and timing (midday entry with weak structure)."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
