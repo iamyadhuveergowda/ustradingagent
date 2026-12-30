@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261230-123241-CRM",
-  "generated_at": "2026-12-30T12:32:41.335181-05:00",
-  "spy_day_pct": -0.6370464948859774,
+  "signal_id": "20261230-123354-CRM",
+  "generated_at": "2026-12-30T12:33:54.775348-05:00",
+  "spy_day_pct": -0.6343298787030973,
   "candidates": [
     {
       "ticker": "CRM",
       "signal": "SELL",
-      "ltp": 154.63,
-      "stop": 155.62,
-      "target": 152.17,
+      "ltp": 154.72,
+      "stop": 155.71,
+      "target": 152.26,
       "qty": 253,
       "indicators": {
         "rsi": 40.96,
         "atr": 0.6562,
         "vol_ratio": 2.18
       },
-      "scout_reason": "SPY -0.64% aligns with SELL",
+      "scout_reason": "SPY -0.63% aligns with SELL",
       "candles_5m": [
         [
           "10:55",
@@ -174,14 +174,14 @@
           154.71,
           154.72,
           154.63,
-          154.63,
-          552
+          154.72,
+          653
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-30T12:32:42.099836-05:00"
+      "outcome_at": "2026-12-30T12:33:55.624819-05:00"
     }
   ]
 }
