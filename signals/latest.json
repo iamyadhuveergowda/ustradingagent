@@ -1,30 +1,22 @@
 {
-  "signal_id": "20261230-132116-NKE",
-  "generated_at": "2026-12-30T13:21:16.740668-05:00",
-  "spy_day_pct": -0.8754295649339251,
+  "signal_id": "20261230-132349-NKE",
+  "generated_at": "2026-12-30T13:23:49.068810-05:00",
+  "spy_day_pct": -0.8706754866138848,
   "candidates": [
     {
       "ticker": "NKE",
       "signal": "SELL",
-      "ltp": 32.69,
-      "stop": 32.83,
-      "target": 32.34,
-      "qty": 1200,
+      "ltp": 32.67,
+      "stop": 32.81,
+      "target": 32.33,
+      "qty": 1201,
       "indicators": {
         "rsi": 35.08,
         "atr": 0.0923,
         "vol_ratio": 1.29
       },
-      "scout_reason": "SPY -0.88% aligns with SELL",
+      "scout_reason": "SPY -0.87% aligns with SELL",
       "candles_5m": [
-        [
-          "11:40",
-          32.72,
-          32.74,
-          32.7,
-          32.7,
-          24696
-        ],
         [
           "11:45",
           32.7,
@@ -176,12 +168,20 @@
           32.63,
           32.66,
           9194
+        ],
+        [
+          "13:20",
+          32.68,
+          32.69,
+          32.67,
+          32.67,
+          4671
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-30T13:21:17.714543-05:00"
+      "outcome_at": "2026-12-30T13:23:49.787425-05:00"
     }
   ]
 }
