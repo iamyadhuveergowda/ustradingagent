@@ -6459,5 +6459,33 @@
     "outcome": "CLOSE",
     "outcome_r": 0.97,
     "outcome_at": "2026-12-29T21:13:34-05:00"
+  },
+  {
+    "signal_id": "20261230-114227-AMAT",
+    "signal_time": "2026-12-30T11:42:27-05:00",
+    "judged_at": "2026-12-30T11:43:37-05:00",
+    "age_min": 1.2,
+    "ticker": "AMAT",
+    "action": "SELL",
+    "entry": 290.4,
+    "stop": 292.55,
+    "target": 285.04,
+    "qty": 135,
+    "setup_hash": "62b17d2a31af42fe02e351731c61e285eb4f38d6",
+    "index_name": "SPY",
+    "index_day_pct": -0.6139552573314654,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price is currently at 290.80 (11:42 ET), just below the entry trigger of 290.40, indicating a potential exhaustion of the downside momentum. The last 12 candles show a choppy, sideways structure with no clear directional close, and the volume ratio (1.55) does not strongly support the SELL thesis. The RSI (36.36) is neutral, not extreme, and the pullback lacks conviction. The stop (292.55) is 1.5 ATR away, but the target (285.04) is 3.75 ATR away, which is aggressive given the remaining 258 minutes (4.3 hours) to close. The reward:risk ratio (2.49) is mathematically appealing, but the lack of a clear pullback structure and the proximity to the close make this trade risky.",
+      "macro": "SPY's -0.61% day move aligns with the SELL thesis, but the intraday structure of AMAT does not reflect a strong bearish continuation. Without additional macro catalysts or a clearer technical breakdown, the trade lacks conviction.",
+      "risk": "No earnings or results risk identified. However, the trade's feasibility is TIGHT due to the target distance (3.75 ATR) and limited time to close (258 minutes). The lack of a clear pullback structure and the proximity to the session close increase the risk of being stopped out or missing the target."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
