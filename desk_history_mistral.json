@@ -6428,9 +6428,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-29T21:13:34-05:00"
   },
   {
     "signal_id": "20261229-130709-ORCL",
@@ -6456,8 +6456,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.97,
+    "outcome_at": "2026-12-29T21:13:34-05:00"
   }
 ]
