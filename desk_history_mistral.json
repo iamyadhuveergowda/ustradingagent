@@ -6515,5 +6515,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-122221-ADBE",
+    "signal_time": "2026-12-30T12:22:21-05:00",
+    "judged_at": "2026-12-30T12:23:30-05:00",
+    "age_min": 1.2,
+    "ticker": "ADBE",
+    "action": "SELL",
+    "entry": 202.74,
+    "stop": 203.66,
+    "target": 200.41,
+    "qty": 193,
+    "setup_hash": "283a2b9c034095c3674c257fe3bebfd20d5ac5dc",
+    "index_name": "SPY",
+    "index_day_pct": -0.6146344113772009,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price action shows a choppy, sideways consolidation with no clear directional exhaustion into the SELL entry at 202.74. The last 12 candles (11:25–12:20) exhibit a narrow range (201.84–202.87) and lack a decisive close outside the prior candle’s range, which weakens the case for a pullback trade. The RSI (38.65) is neutral, not extreme, and the volume ratio (1.85) does not confirm exhaustion. The stop (203.66) is 1.49 ATR away, but the target (200.41) is 3.76 ATR away—while the reward:risk (2.53) is favorable, the geometry is stretched for the remaining 218 minutes (218/60 = 3.63 hours). The 12:20 candle closed at 202.75, just below the entry (202.74), but the structure is not compelling enough to risk a SELL in a weakening SPY (-0.61%) without clearer exhaustion or a break of structure.",
+      "macro": "SPY’s -0.61% day move aligns with the SELL thesis, but the lack of a broader market regime signal (e.g., SPY breaking below key intraday support) limits conviction. Without additional context (e.g., VWAP, news, or sector leadership), the trade relies solely on relative weakness in ADBE, which is insufficient for a GO.",
+      "risk": "No earnings risk for ADBE today/tomorrow. However, the trade’s feasibility is TIGHT due to the target’s distance (3.76 ATR) and time remaining (218 minutes). A GO would require a break below 202.68 (12:20 low) with volume confirmation to validate exhaustion, but even then, the session’s late hour (14:30+ entries are higher risk) and lack of structural clarity make this a low-probability setup."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
