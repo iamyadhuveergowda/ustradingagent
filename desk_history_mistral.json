@@ -6599,5 +6599,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-132116-NKE",
+    "signal_time": "2026-12-30T13:21:16-05:00",
+    "judged_at": "2026-12-30T13:22:27-05:00",
+    "age_min": 1.2,
+    "ticker": "NKE",
+    "action": "SELL",
+    "entry": 32.69,
+    "stop": 32.83,
+    "target": 32.34,
+    "qty": 1200,
+    "setup_hash": "4a93f1214af6e6dacc44b20158cc02cb37211c63",
+    "index_name": "SPY",
+    "index_day_pct": -0.8754295649339251,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "Price action shows a choppy, sideways structure with no clear directional exhaustion into the entry at 32.69. The last 12 candles exhibit a tight range (32.63-32.74) with no decisive break or rejection, and the 13:15 candle closed near its low (32.66) but lacked follow-through. The RSI (35.08) is neutral, not extreme, and the volume ratio (1.29) is not indicative of strong directional conviction. The stop (32.83) is 1.52 ATR away, which is wide for a SELL in this regime, and the target (32.34) is 3.79 ATR away—feasible but not compelling given the lack of structure. The pullback lacks a clear impulse or exhaustion candle to justify a SELL entry.",
+      "macro": "SPY's -0.88% day move aligns with the SELL thesis, but the intraday structure of NKE does not reflect broader market weakness. Without a clear catalyst or momentum shift, the trade lacks conviction.",
+      "risk": "No earnings or macro risks identified for NKE today. However, the lack of directional clarity in the candles and the proximity to the 16:00 ET close (159 minutes remaining) make this a low-probability setup. The reward:risk (2.5) is mathematically attractive, but the technical setup is insufficient to override the caution."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
