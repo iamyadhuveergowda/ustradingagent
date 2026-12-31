@@ -6711,5 +6711,33 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261231-130811-AMAT",
+    "signal_time": "2026-12-31T13:08:11-05:00",
+    "judged_at": "2026-12-31T13:09:19-05:00",
+    "age_min": 1.1,
+    "ticker": "AMAT",
+    "action": "SELL",
+    "entry": 284.17,
+    "stop": 285.87,
+    "target": 279.89,
+    "qty": 138,
+    "setup_hash": "dc33a5a98239e13aef620c21fe9ffaab8e64001b",
+    "index_name": "SPY",
+    "index_day_pct": -1.2993777241700728,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "notes": {
+      "technical": "The pullback into the SELL entry at **284.17** is not orderly: the last 12 candles show a chaotic, high-volume spike at **13:00** (7741 vol) with a **285.38** high, followed by a **13:05** close at **284.17** on **2388 vol**—a late, sharp reversal with no clear exhaustion. The **vol_ratio (10.14)** suggests aggressive distribution, but the structure lacks a defined pullback low or a directional close. The **stop (285.87)** is **1.49 ATR** away, but the **target (279.89)** is **3.76 ATR**—a **2.52:1 reward:risk**—but the **172 minutes left** make this a tight timeframe for a full move. The **RSI (38.9)** is neutral, not overbought, but the lack of a clean entry candle (e.g., a close below **284.17** with a lower low) weakens conviction.",
+      "macro": "SPY’s **-1.30% day move** aligns with the SELL thesis, but intraday momentum is unclear without VWAP or news. The **13:08 ET** signal is late in the session (only **172 minutes to close**), reducing the window for a full **4.28-point (284.17 → 279.89)** move.",
+      "risk": "No **results_risk** for AMAT today/tomorrow. However, the **high-volume spike at 13:00** could indicate a short squeeze or late-day profit-taking, increasing the risk of a false break or a sharp reversal. The **feasibility** is **TIGHT** due to time constraints, and the lack of a clean entry structure further reduces the trade’s validity."
+    },
+    "results_risk": "",
+    "feasibility": "",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
