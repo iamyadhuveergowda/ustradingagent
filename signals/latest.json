@@ -1,21 +1,21 @@
 {
-  "signal_id": "20261231-130811-AMAT",
-  "generated_at": "2026-12-31T13:08:11.430582-05:00",
-  "spy_day_pct": -1.2993777241700728,
+  "signal_id": "20261231-131046-AMAT",
+  "generated_at": "2026-12-31T13:10:46.450304-05:00",
+  "spy_day_pct": -1.3185668466789118,
   "candidates": [
     {
       "ticker": "AMAT",
       "signal": "SELL",
-      "ltp": 284.17,
-      "stop": 285.87,
-      "target": 279.89,
+      "ltp": 284.09,
+      "stop": 285.8,
+      "target": 279.82,
       "qty": 138,
       "indicators": {
         "rsi": 38.9,
         "atr": 1.1387,
         "vol_ratio": 10.14
       },
-      "scout_reason": "SPY -1.30% aligns with SELL",
+      "scout_reason": "SPY -1.32% aligns with SELL",
       "candles_5m": [
         [
           "11:30",
@@ -174,14 +174,14 @@
           284.09,
           284.19,
           284.01,
-          284.17,
-          2388
+          284.09,
+          2700
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "INTO_WALL: entry 284.17 is within 0.5*ATR (0.57) of recent swing low 283.96 (13:00 candle)",
-      "outcome_at": "2026-12-31T13:08:16.675893-05:00"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-31T13:10:47.336057-05:00"
     }
   ]
 }
