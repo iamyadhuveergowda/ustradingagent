@@ -1,30 +1,22 @@
 {
-  "signal_id": "20261231-131046-AMAT",
-  "generated_at": "2026-12-31T13:10:46.450304-05:00",
-  "spy_day_pct": -1.3185668466789118,
+  "signal_id": "20261231-131311-AMAT",
+  "generated_at": "2026-12-31T13:13:11.665887-05:00",
+  "spy_day_pct": -1.3302173853449986,
   "candidates": [
     {
       "ticker": "AMAT",
       "signal": "SELL",
-      "ltp": 284.09,
-      "stop": 285.8,
-      "target": 279.82,
+      "ltp": 284.04,
+      "stop": 285.75,
+      "target": 279.77,
       "qty": 138,
       "indicators": {
-        "rsi": 38.9,
+        "rsi": 38.6,
         "atr": 1.1387,
-        "vol_ratio": 10.14
+        "vol_ratio": 2.39
       },
-      "scout_reason": "SPY -1.32% aligns with SELL",
+      "scout_reason": "SPY -1.33% aligns with SELL",
       "candles_5m": [
-        [
-          "11:30",
-          286.02,
-          286.47,
-          286.02,
-          286.47,
-          576
-        ],
         [
           "11:35",
           285.61,
@@ -176,12 +168,20 @@
           284.01,
           284.09,
           2700
+        ],
+        [
+          "13:10",
+          283.96,
+          284.04,
+          283.96,
+          284.04,
+          885
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-31T13:10:47.336057-05:00"
+      "outcome_at": "2026-12-31T13:13:12.511995-05:00"
     }
   ]
 }
