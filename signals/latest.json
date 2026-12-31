@@ -1,30 +1,22 @@
 {
-  "signal_id": "20261231-122055-CRM",
-  "generated_at": "2026-12-31T12:20:55.236292-05:00",
-  "spy_day_pct": -1.252775569505741,
+  "signal_id": "20261231-122326-CRM",
+  "generated_at": "2026-12-31T12:23:26.928658-05:00",
+  "spy_day_pct": -1.1842429891170243,
   "candidates": [
     {
       "ticker": "CRM",
       "signal": "SELL",
-      "ltp": 150.81,
-      "stop": 151.57,
-      "target": 148.94,
-      "qty": 260,
+      "ltp": 151.01,
+      "stop": 151.76,
+      "target": 149.13,
+      "qty": 259,
       "indicators": {
         "rsi": 39.25,
         "atr": 0.5006,
         "vol_ratio": 1.56
       },
-      "scout_reason": "SPY -1.25% aligns with SELL",
+      "scout_reason": "SPY -1.18% aligns with SELL",
       "candles_5m": [
-        [
-          "10:40",
-          150.74,
-          150.82,
-          150.62,
-          150.72,
-          3736
-        ],
         [
           "10:45",
           150.79,
@@ -176,35 +168,35 @@
           150.66,
           150.72,
           3100
+        ],
+        [
+          "12:20",
+          150.77,
+          151.01,
+          150.77,
+          151.0,
+          1167
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-31T12:20:56.251104-05:00"
+      "outcome_at": "2026-12-31T12:23:28.028075-05:00"
     },
     {
       "ticker": "LLY",
       "signal": "SELL",
-      "ltp": 1325.86,
-      "stop": 1331.16,
-      "target": 1312.6,
+      "ltp": 1325.81,
+      "stop": 1331.11,
+      "target": 1312.55,
       "qty": 29,
       "indicators": {
         "rsi": 37.33,
         "atr": 3.0972,
         "vol_ratio": 1.85
       },
-      "scout_reason": "SPY -1.25% aligns with SELL",
+      "scout_reason": "SPY -1.18% aligns with SELL",
       "candles_5m": [
-        [
-          "10:40",
-          1329.69,
-          1329.8,
-          1326.94,
-          1326.94,
-          198
-        ],
         [
           "10:45",
           1326.39,
@@ -356,12 +348,20 @@
           1325.18,
           1325.61,
           1057
+        ],
+        [
+          "12:20",
+          1325.86,
+          1326.26,
+          1325.8,
+          1325.81,
+          504
         ]
       ],
       "stop_floor_bound": true,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-31T12:20:56.251149-05:00"
+      "outcome_at": "2026-12-31T12:23:28.028093-05:00"
     }
   ]
 }
