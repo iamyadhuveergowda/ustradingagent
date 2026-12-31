@@ -6484,9 +6484,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-30T20:55:25-05:00"
   },
   {
     "signal_id": "20261230-121723-QCOM",
@@ -6512,9 +6512,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.57,
+    "outcome_at": "2026-12-30T20:55:25-05:00"
   },
   {
     "signal_id": "20261230-122221-ADBE",
@@ -6540,9 +6540,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.03,
+    "outcome_at": "2026-12-30T20:55:25-05:00"
   },
   {
     "signal_id": "20261230-123354-CRM",
@@ -6568,9 +6568,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.73,
+    "outcome_at": "2026-12-30T20:55:25-05:00"
   },
   {
     "signal_id": "20261230-124615-ORCL",
@@ -6596,9 +6596,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.36,
+    "outcome_at": "2026-12-30T20:55:25-05:00"
   },
   {
     "signal_id": "20261230-132116-NKE",
@@ -6624,8 +6624,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.64,
+    "outcome_at": "2026-12-30T20:55:25-05:00"
   }
 ]
