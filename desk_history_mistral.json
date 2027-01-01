@@ -6652,9 +6652,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-31T21:06:45-05:00"
   },
   {
     "signal_id": "20261231-122055-CRM",
@@ -6680,9 +6680,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.29,
+    "outcome_at": "2026-12-31T21:06:45-05:00"
   },
   {
     "signal_id": "20261231-124808-INTU",
@@ -6708,9 +6708,9 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-31T21:06:45-05:00"
   },
   {
     "signal_id": "20261231-130811-AMAT",
@@ -6736,8 +6736,8 @@
     },
     "results_risk": "",
     "feasibility": "",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-31T21:06:45-05:00"
   }
 ]
