@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2027-01-01T01:29:51Z",
+  "fetched_at_utc": "2027-01-01T20:38:56Z",
   "source": "Yahoo Finance chart API (unofficial)",
   "indices": [
     {
@@ -92,7 +92,7 @@
       "quote_time_utc": "2026-12-31T21:15:01Z",
       "quote_time_et": "16:15",
       "quote_date_et": "2026-12-31",
-      "session_open": false,
+      "session_open": true,
       "spark": [
         15.43,
         15.55,
