@@ -1,103 +1,103 @@
 {
-  "fetched_at_utc": "2026-12-31T20:22:10Z",
+  "fetched_at_utc": "2027-01-01T01:29:51Z",
   "source": "Yahoo Finance chart API (unofficial)",
   "indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7263.92,
+      "price": 7265.61,
       "prev_close": 7331.44,
-      "change": -67.52,
-      "change_pct": -0.921,
-      "quote_time_utc": "2026-12-31T20:22:09Z",
-      "quote_time_et": "15:22",
+      "change": -65.83,
+      "change_pct": -0.898,
+      "quote_time_utc": "2026-12-31T21:30:26Z",
+      "quote_time_et": "16:30",
       "quote_date_et": "2026-12-31",
-      "session_open": true,
+      "session_open": false,
       "spark": [
         7430.93,
         7418.97,
         7393.4,
         7331.44,
-        7263.92
+        7265.61
       ],
       "stale": false
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "price": 49501.22,
+      "price": 49520.78,
       "prev_close": 49962.51,
-      "change": -461.29,
-      "change_pct": -0.923,
-      "quote_time_utc": "2026-12-31T20:22:09Z",
-      "quote_time_et": "15:22",
+      "change": -441.73,
+      "change_pct": -0.884,
+      "quote_time_utc": "2026-12-31T21:30:41Z",
+      "quote_time_et": "16:30",
       "quote_date_et": "2026-12-31",
-      "session_open": true,
+      "session_open": false,
       "spark": [
         50539.15,
         50481.92,
         50455.94,
         49962.51,
-        49501.22
+        49520.78
       ],
       "stale": false
     },
     {
       "name": "Nasdaq Composite",
       "symbol": "^IXIC",
-      "price": 24490.83,
+      "price": 24493.17,
       "prev_close": 24729.82,
-      "change": -238.99,
-      "change_pct": -0.966,
-      "quote_time_utc": "2026-12-31T20:22:07Z",
-      "quote_time_et": "15:22",
+      "change": -236.65,
+      "change_pct": -0.957,
+      "quote_time_utc": "2026-12-31T22:15:59Z",
+      "quote_time_et": "17:15",
       "quote_date_et": "2026-12-31",
-      "session_open": true,
+      "session_open": false,
       "spark": [
         25187.15,
         25090.63,
         24936.33,
         24729.82,
-        24490.83
+        24493.17
       ],
       "stale": false
     },
     {
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "price": 2611.81,
+      "price": 2621.44,
       "prev_close": 2645.18,
-      "change": -33.37,
-      "change_pct": -1.261,
-      "quote_time_utc": "2026-12-31T20:07:05Z",
-      "quote_time_et": "15:07",
+      "change": -23.74,
+      "change_pct": -0.897,
+      "quote_time_utc": "2026-12-31T21:30:06Z",
+      "quote_time_et": "16:30",
       "quote_date_et": "2026-12-31",
-      "session_open": true,
+      "session_open": false,
       "spark": [
         2701.4,
         2692.19,
         2686.33,
         2645.18,
-        2611.81
+        2621.44
       ],
       "stale": false
     },
     {
       "name": "CBOE VIX",
       "symbol": "^VIX",
-      "price": 18.16,
+      "price": 17.69,
       "prev_close": 16.82,
-      "change": 1.34,
-      "change_pct": 7.967,
-      "quote_time_utc": "2026-12-31T20:07:01Z",
-      "quote_time_et": "15:07",
+      "change": 0.87,
+      "change_pct": 5.172,
+      "quote_time_utc": "2026-12-31T21:15:01Z",
+      "quote_time_et": "16:15",
       "quote_date_et": "2026-12-31",
-      "session_open": true,
+      "session_open": false,
       "spark": [
         15.43,
         15.55,
         16.82,
-        18.16
+        17.69
       ],
       "stale": false
     }
